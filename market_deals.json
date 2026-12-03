@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02T03:07:56.634575+00:00",
+  "updated_at_utc": "2026-12-03T07:52:49.927858+00:00",
   "source": "PrijsProfeet API /search",
   "limitations": [
     "Rotating partial food-term search; not a complete assortment",
@@ -9,42 +9,15 @@
   "search_coverage": {
     "requested_terms": 24,
     "available_terms": 187,
-    "daily_slot": 0,
+    "daily_slot": 1,
     "complete": false,
-    "retained_product_records": 203,
+    "retained_product_records": 144,
     "successful_terms": 24
   },
   "stores": {
     "Jumbo": {
-      "updated_at": "2026-12-02T03:07:56.634575+00:00",
+      "updated_at": "2026-12-03T07:52:49.927858+00:00",
       "deals": [
-        {
-          "product_id": "jumbo_421330PAK",
-          "base_product_id": "jumbo_421330PAK",
-          "ean": "8715700119939",
-          "quantity": null,
-          "product_url": "https://www.jumbo.com/producten/heinz-tomaten-blokjes-biologisch-421330PAK",
-          "promotion_type": "percentage",
-          "multi_buy_quantity": null,
-          "multi_buy_price": null,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": 10,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Heinz Tomaten blokjes biologisch",
-          "discount": "56.8% korting",
-          "price": 0.99,
-          "original_price": 2.29,
-          "valid_from": "2026-12-02",
-          "valid_until": "2026-12-08",
-          "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
         {
           "product_id": "jumbo_599258PAK",
           "base_product_id": "jumbo_599258PAK",
@@ -69,7 +42,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "kikkererwten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -96,7 +69,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -123,34 +96,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "kikkererwten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_774266STK",
-          "base_product_id": "jumbo_774266STK",
-          "ean": "8445292262309",
-          "quantity": "35 g",
-          "product_url": "https://www.jumbo.com/producten/nestle-baby-snack-wavy-chips-appel-wortel-12-36-maanden-35-g-774266STK",
-          "promotion_type": "percentage",
-          "multi_buy_quantity": null,
-          "multi_buy_price": null,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Nestlé Baby Snack Wavy Chips Appel Wortel 12-36 Maanden 35 g",
-          "discount": "50.2% korting",
-          "price": 1.19,
-          "original_price": 2.39,
-          "valid_from": "2026-12-02",
-          "valid_until": "2026-12-13",
-          "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -177,34 +123,7 @@
           "valid_from": "2026-11-25",
           "valid_until": "2026-12-08",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_747044STK",
-          "base_product_id": "jumbo_747044STK",
-          "ean": "8720634784894",
-          "quantity": "150 g",
-          "product_url": "https://www.jumbo.com/producten/chabichou-zachte-geitenkaas-45-150-g-747044STK",
-          "promotion_type": "one_plus_one",
-          "multi_buy_quantity": 2,
-          "multi_buy_price": 4.99,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": 6,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Chabichou Zachte Geitenkaas 45+ 150 g",
-          "discount": "49.9% korting",
-          "price": 2.5,
-          "original_price": 4.99,
-          "valid_from": "2026-11-25",
-          "valid_until": "2026-12-08",
-          "source_term": "zachte geitenkaas",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -262,60 +181,6 @@
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
-          "product_id": "jumbo_713960STK",
-          "base_product_id": "jumbo_713960STK",
-          "ean": "3259781000786",
-          "quantity": "200 g",
-          "product_url": "https://www.jumbo.com/producten/renard-gillard-brie-de-meaux-aop-200-g-713960STK",
-          "promotion_type": "one_plus_one",
-          "multi_buy_quantity": 2,
-          "multi_buy_price": 3.99,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": 6,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Renard Gillard Brie de Meaux AOP 200 g",
-          "discount": "49.9% korting",
-          "price": 2.0,
-          "original_price": 3.99,
-          "valid_from": "2026-11-25",
-          "valid_until": "2026-12-08",
-          "source_term": "brie",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_577149ZK",
-          "base_product_id": "jumbo_577149ZK",
-          "ean": "8720600616426",
-          "quantity": "550 g",
-          "product_url": "https://www.jumbo.com/producten/hak-mild-mexicaans-gekruid-burrito-schotel-met-kidneybonen-wortel-doperwten-550g-577149ZK",
-          "promotion_type": "one_plus_one",
-          "multi_buy_quantity": 2,
-          "multi_buy_price": 3.29,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "HAK mild Mexicaans gekruid Burrito schotel met kidneybonen, wortel & doperwten 550g",
-          "discount": "49.8% korting",
-          "price": 1.65,
-          "original_price": 3.29,
-          "valid_from": "2026-12-02",
-          "valid_until": "2026-12-08",
-          "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
           "product_id": "jumbo_633407ZK",
           "base_product_id": "jumbo_633407ZK",
           "ean": "8720600665554",
@@ -339,7 +204,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "kikkererwten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -366,7 +231,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "aardappelen",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -393,7 +258,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "kikkererwten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -420,34 +285,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_563521PAK",
-          "base_product_id": "jumbo_563521PAK",
-          "ean": "8410066139507",
-          "quantity": null,
-          "product_url": "https://www.jumbo.com/producten/heinz-tomaten-gezeefd-biologisch-563521PAK",
-          "promotion_type": "percentage",
-          "multi_buy_quantity": null,
-          "multi_buy_price": null,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": 10,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Heinz Tomaten gezeefd biologisch",
-          "discount": "44.7% korting",
-          "price": 0.99,
-          "original_price": 1.79,
-          "valid_from": "2026-12-02",
-          "valid_until": "2026-12-08",
-          "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -474,7 +312,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "aardappelen",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -528,34 +366,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_158340PAK",
-          "base_product_id": "jumbo_158340PAK",
-          "ean": "8715700422237",
-          "quantity": null,
-          "product_url": "https://www.jumbo.com/producten/heinz-tomaten-met-knoflook-158340PAK",
-          "promotion_type": "percentage",
-          "multi_buy_quantity": null,
-          "multi_buy_price": null,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": 10,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Heinz Tomaten met knoflook",
-          "discount": "41.4% korting",
-          "price": 0.99,
-          "original_price": 1.69,
-          "valid_from": "2026-12-02",
-          "valid_until": "2026-12-08",
-          "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -582,34 +393,34 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "aardappelen",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
-          "product_id": "jumbo_164609BLK",
-          "base_product_id": "jumbo_164609BLK",
-          "ean": "8715700422275",
-          "quantity": null,
-          "product_url": "https://www.jumbo.com/producten/heinz-tomaten-gepeld-biologisch-164609BLK",
-          "promotion_type": "percentage",
-          "multi_buy_quantity": null,
-          "multi_buy_price": null,
+          "product_id": "jumbo_652384BUS",
+          "base_product_id": "jumbo_652384BUS",
+          "ean": "5053990127740",
+          "quantity": "165 g",
+          "product_url": "https://www.jumbo.com/producten/pringles-zure-room-uien-165-g-652384BUS",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 3.49,
           "loyalty_program": null,
           "loyalty_price": null,
-          "max_per_customer": 10,
+          "max_per_customer": 8,
           "in_store_only": null,
           "online_only": null,
           "valid_until_estimated": null,
           "card_required": false,
           "personal_offer": false,
-          "name": "Heinz Tomaten gepeld biologisch",
-          "discount": "37.7% korting",
-          "price": 0.99,
-          "original_price": 1.59,
+          "name": "Pringles Zure Room & Uien 165 g",
+          "discount": "37.3% korting",
+          "price": 1.75,
+          "original_price": 2.79,
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
-          "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "source_term": "zure room",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -636,7 +447,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "pasta",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -663,7 +474,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "pasta",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -688,9 +499,36 @@
           "price": 2.0,
           "original_price": 3.09,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "jumbo_693996CUP",
+          "base_product_id": "jumbo_693996CUP",
+          "ean": "8718452923427",
+          "quantity": "80 g",
+          "product_url": "https://www.jumbo.com/producten/jumbo-rolletje-salami-met-kruidenroomkaas-80-g-693996CUP",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 3,
+          "multi_buy_price": 6.0,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": null,
+          "online_only": null,
+          "valid_until_estimated": null,
+          "card_required": false,
+          "personal_offer": false,
+          "name": "Jumbo Rolletje Salami met Kruidenroomkaas 80 g",
+          "discount": "35.3% korting",
+          "price": 2.0,
+          "original_price": 3.09,
+          "valid_from": "2026-11-25",
+          "valid_until": "2026-12-29",
+          "source_term": "kruidenroomkaas",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -717,34 +555,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "aardappelen",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_784501TRA",
-          "base_product_id": "jumbo_784501TRA",
-          "ean": "8726900067944",
-          "quantity": "440 g",
-          "product_url": "https://www.jumbo.com/producten/jumbo-albondigas-gehaktballetjes-in-tomatensaus-440-g-784501TRA",
-          "promotion_type": "one_plus_one",
-          "multi_buy_quantity": 3,
-          "multi_buy_price": 11.98,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Jumbo Albondigas Gehaktballetjes in Tomatensaus 440 g",
-          "discount": "33.4% korting",
-          "price": 3.99,
-          "original_price": 5.99,
-          "valid_from": "2026-11-02",
-          "valid_until": "2026-12-22",
-          "source_term": "gehaktballetjes",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -769,9 +580,9 @@
           "price": 2.0,
           "original_price": 3.0,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -796,9 +607,9 @@
           "price": 2.0,
           "original_price": 3.0,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -823,9 +634,9 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "eieren",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -850,9 +661,9 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "eieren",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -877,9 +688,9 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -904,9 +715,9 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -931,9 +742,36 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "jumbo_795607BAK",
+          "base_product_id": "jumbo_795607BAK",
+          "ean": "8726900064059",
+          "quantity": "180 g",
+          "product_url": "https://www.jumbo.com/producten/jumbo-trio-dip-rode-pesto-creme-fraiche-basilicumaioli-180-g-795607BAK",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 3,
+          "multi_buy_price": 6.0,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": null,
+          "online_only": null,
+          "valid_until_estimated": null,
+          "card_required": false,
+          "personal_offer": false,
+          "name": "Jumbo Trio Dip Rode Pesto, Crème Fraîche, Basilicumaioli 180 g",
+          "discount": "33.1% korting",
+          "price": 2.0,
+          "original_price": 2.99,
+          "valid_from": "2026-11-25",
+          "valid_until": "2026-12-29",
+          "source_term": "creme fraiche",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -958,9 +796,9 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -985,9 +823,9 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1012,9 +850,36 @@
           "price": 2.0,
           "original_price": 2.99,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "jumbo_587134DS",
+          "base_product_id": "jumbo_587134DS",
+          "ean": "8710861914492",
+          "quantity": null,
+          "product_url": "https://www.jumbo.com/producten/mora-mini-s-oven-airfryer-mozzarella-cheese-bites-13-x-18-g-doos-587134DS",
+          "promotion_type": "percentage",
+          "multi_buy_quantity": null,
+          "multi_buy_price": null,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": null,
+          "online_only": null,
+          "valid_until_estimated": null,
+          "card_required": false,
+          "personal_offer": false,
+          "name": "Mora Mini's Oven & Airfryer Mozzarella Cheese Bites 13 x 18 g Doos",
+          "discount": "30.1% korting",
+          "price": 3.49,
+          "original_price": 4.99,
+          "valid_from": "2026-12-02",
+          "valid_until": "2026-12-08",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1041,7 +906,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "broccoli",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1068,7 +933,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1095,7 +960,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1122,7 +987,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1201,9 +1066,9 @@
           "price": 2.0,
           "original_price": 2.79,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "eieren",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1228,9 +1093,9 @@
           "price": 2.0,
           "original_price": 2.79,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "eieren",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1282,9 +1147,9 @@
           "price": 2.0,
           "original_price": 2.69,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1311,7 +1176,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-13",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1338,7 +1203,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-13",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1392,61 +1257,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_164608BLK",
-          "base_product_id": "jumbo_164608BLK",
-          "ean": "8715700422268",
-          "quantity": null,
-          "product_url": "https://www.jumbo.com/producten/heinz-tomaten-gepeld-164608BLK",
-          "promotion_type": "percentage",
-          "multi_buy_quantity": null,
-          "multi_buy_price": null,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": 10,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Heinz Tomaten Gepeld",
-          "discount": "23.3% korting",
-          "price": 0.99,
-          "original_price": 1.29,
-          "valid_from": "2026-12-02",
-          "valid_until": "2026-12-08",
-          "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "jumbo_694125CUP",
-          "base_product_id": "jumbo_694125CUP",
-          "ean": "8718452923090",
-          "quantity": "80 g",
-          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-dadels-met-geitenkaas-80-g-694125CUP",
-          "promotion_type": "multi_buy",
-          "multi_buy_quantity": 3,
-          "multi_buy_price": 6.0,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Jumbo Gevulde Dadels met Geitenkaas 80 g",
-          "discount": "22.8% korting",
-          "price": 2.0,
-          "original_price": 2.59,
-          "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
-          "source_term": "dadels",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1471,9 +1282,9 @@
           "price": 2.5,
           "original_price": 3.19,
           "valid_from": "2026-01-01",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1500,7 +1311,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "aardappelen",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1525,9 +1336,9 @@
           "price": 2.0,
           "original_price": 2.49,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1552,9 +1363,9 @@
           "price": 2.0,
           "original_price": 2.49,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1579,9 +1390,63 @@
           "price": 2.0,
           "original_price": 2.49,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "jumbo_785154BAK",
+          "base_product_id": "jumbo_785154BAK",
+          "ean": "8726900064035",
+          "quantity": "110 g",
+          "product_url": "https://www.jumbo.com/producten/jumbo-zure-room-balsamico-zwarte-knoflook-110-g-785154BAK",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 3,
+          "multi_buy_price": 6.0,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": null,
+          "online_only": null,
+          "valid_until_estimated": null,
+          "card_required": false,
+          "personal_offer": false,
+          "name": "Jumbo Zure Room Balsamico Zwarte Knoflook 110 g",
+          "discount": "19.7% korting",
+          "price": 2.0,
+          "original_price": 2.49,
+          "valid_from": "2026-11-25",
+          "valid_until": "2026-12-29",
+          "source_term": "zure room",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "jumbo_544636BAK",
+          "base_product_id": "jumbo_544636BAK",
+          "ean": "8718452788767",
+          "quantity": "120 gram",
+          "product_url": "https://www.jumbo.com/producten/la-place-kruiden-roomkaas-met-creme-fraiche-bieslook-peterselie-120-g-544636BAK",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 3,
+          "multi_buy_price": 6.0,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": null,
+          "online_only": null,
+          "valid_until_estimated": null,
+          "card_required": false,
+          "personal_offer": false,
+          "name": "La Place Kruiden Roomkaas met Crème Fraîche, Bieslook & Peterselie 120 g",
+          "discount": "19.7% korting",
+          "price": 2.0,
+          "original_price": 2.49,
+          "valid_from": "2026-11-25",
+          "valid_until": "2026-12-29",
+          "source_term": "creme fraiche",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1608,7 +1473,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "rijst",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1639,33 +1504,6 @@
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
-          "product_id": "jumbo_714364STK",
-          "base_product_id": "jumbo_714364STK",
-          "ean": "8718452968855",
-          "quantity": "120 g",
-          "product_url": "https://www.jumbo.com/producten/jumbo-scharrel-kipfilet-120-g-714364STK",
-          "promotion_type": "multi_buy",
-          "multi_buy_quantity": 2,
-          "multi_buy_price": 5.0,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": null,
-          "online_only": null,
-          "valid_until_estimated": null,
-          "card_required": false,
-          "personal_offer": false,
-          "name": "Jumbo Scharrel Kipfilet 120 g",
-          "discount": "13.5% korting",
-          "price": 2.5,
-          "original_price": 2.89,
-          "valid_from": "2026-03-11",
-          "valid_until": "2026-12-22",
-          "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
           "product_id": "jumbo_780590CUP",
           "base_product_id": "jumbo_780590CUP",
           "ean": "8718452990283",
@@ -1687,9 +1525,9 @@
           "price": 2.0,
           "original_price": 2.29,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1716,7 +1554,7 @@
           "valid_from": "2026-12-02",
           "valid_until": "2026-12-08",
           "source_term": "broccoli",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1741,9 +1579,9 @@
           "price": 2.0,
           "original_price": 2.09,
           "valid_from": "2026-11-25",
-          "valid_until": "2026-12-22",
+          "valid_until": "2026-12-29",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -1863,7 +1701,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-aardappelen-kruimig-stamppot-600-g-702956ZK",
           "product_id": "jumbo_702956ZK",
           "base_product_id": "jumbo_702956ZK",
-          "extracted_at": "2026-12-02T00:05:07.851000",
+          "extracted_at": "2026-12-03T00:05:07.412000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1873,7 +1711,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-blokjes-zoete-aardappel-400-g-790959ZK",
           "product_id": "jumbo_790959ZK",
           "base_product_id": "jumbo_790959ZK",
-          "extracted_at": "2026-12-02T00:05:07.847000",
+          "extracted_at": "2026-12-03T00:05:07.388000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1883,7 +1721,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-mix-pompoen-zoete-aardappel-400-g-703750ZK",
           "product_id": "jumbo_703750ZK",
           "base_product_id": "jumbo_703750ZK",
-          "extracted_at": "2026-12-02T00:05:07.848000",
+          "extracted_at": "2026-12-03T00:05:07.388000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1893,7 +1731,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-blokjes-zoete-aardappel-400-g-276411ZK",
           "product_id": "jumbo_276411ZK",
           "base_product_id": "jumbo_276411ZK",
-          "extracted_at": "2026-12-02T00:05:07.848000",
+          "extracted_at": "2026-12-03T00:05:07.389000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1903,7 +1741,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-frietjes-zoete-aardappel-400-g-329563ZK",
           "product_id": "jumbo_329563ZK",
           "base_product_id": "jumbo_329563ZK",
-          "extracted_at": "2026-12-02T00:05:07.849000",
+          "extracted_at": "2026-12-03T00:05:07.390000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1913,7 +1751,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-gesneden-peen-en-ui-hutspot-500-g-380011ZK",
           "product_id": "jumbo_380011ZK",
           "base_product_id": "jumbo_380011ZK",
-          "extracted_at": "2026-12-02T00:05:07.852000",
+          "extracted_at": "2026-12-03T00:05:07.412000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1923,7 +1761,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-herfstmix-spruit-pompoen-rode-ui-400-g-703749ZK",
           "product_id": "jumbo_703749ZK",
           "base_product_id": "jumbo_703749ZK",
-          "extracted_at": "2026-12-02T00:05:07.847000",
+          "extracted_at": "2026-12-03T00:05:07.387000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1933,7 +1771,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-gourmetschotel-kastanjechampignons-ui-en-courgette-165-g-778619BAK",
           "product_id": "jumbo_778619BAK",
           "base_product_id": "jumbo_778619BAK",
-          "extracted_at": "2026-12-02T00:05:06.356000",
+          "extracted_at": "2026-12-03T00:05:05.969000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1943,7 +1781,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-ei-salade-met-lente-ui-150-g-648738CUP",
           "product_id": "jumbo_648738CUP",
           "base_product_id": "jumbo_648738CUP",
-          "extracted_at": "2026-12-02T00:05:10.873000",
+          "extracted_at": "2026-12-03T00:05:10.405000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1953,7 +1791,7 @@
           "product_url": "https://www.jumbo.com/producten/jumbo-filet-americain-ui-150-g-291880BAK",
           "product_id": "jumbo_291880BAK",
           "base_product_id": "jumbo_291880BAK",
-          "extracted_at": "2026-12-02T00:05:11.577000",
+          "extracted_at": "2026-12-03T00:05:11.043000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1963,7 +1801,397 @@
           "product_url": "https://www.jumbo.com/producten/borrelbrood-ui-peterselie-350-g-797363STK",
           "product_id": "jumbo_797363STK",
           "base_product_id": "jumbo_797363STK",
-          "extracted_at": "2026-12-02T00:05:09.162000",
+          "extracted_at": "2026-12-03T00:05:08.705000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Gourmet Mini Kipfilet 120 g",
+          "quantity": "120 g",
+          "price": 3.0,
+          "product_url": "https://www.jumbo.com/producten/jumbo-gourmet-mini-kipfilet-120-g-697225TRA",
+          "product_id": "jumbo_697225TRA",
+          "base_product_id": "jumbo_697225TRA",
+          "extracted_at": "2026-12-03T00:05:05.971000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Mini Kipfilet Lapjes Gemarineerd 130g",
+          "quantity": "130g",
+          "price": 3.0,
+          "product_url": "https://www.jumbo.com/producten/jumbo-mini-kipfilet-lapjes-gemarineerd-130g-767377TRA",
+          "product_id": "jumbo_767377TRA",
+          "base_product_id": "jumbo_767377TRA",
+          "extracted_at": "2026-12-03T00:05:05.972000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Broccoli 500 g",
+          "quantity": "500 g",
+          "price": 1.35,
+          "product_url": "https://www.jumbo.com/producten/jumbo-broccoli-500-g-479521STK",
+          "product_id": "jumbo_479521STK",
+          "base_product_id": "jumbo_479521STK",
+          "extracted_at": "2026-12-03T00:05:07.396000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Stamppot Bloemkool Broccoli met Gehaktballen in Jus 500 g",
+          "quantity": "500 g",
+          "price": 4.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-stamppot-bloemkool-broccoli-met-gehaktballen-in-jus-500-g-712067TRA",
+          "product_id": "jumbo_712067TRA",
+          "base_product_id": "jumbo_712067TRA",
+          "extracted_at": "2026-12-03T00:05:07.375000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Biologische Trostomaten 500 g",
+          "quantity": "500 g",
+          "price": 3.29,
+          "product_url": "https://www.jumbo.com/producten/jumbo-biologische-trostomaten-500-g-159526PAK",
+          "product_id": "jumbo_159526PAK",
+          "base_product_id": "jumbo_159526PAK",
+          "extracted_at": "2026-12-03T00:05:07.425000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Heinz Tomaten Polpa 400g",
+          "quantity": "400g",
+          "price": 1.39,
+          "product_url": "https://www.jumbo.com/producten/heinz-tomaten-polpa-400g-753584BLK",
+          "product_id": "jumbo_753584BLK",
+          "base_product_id": "jumbo_753584BLK",
+          "extracted_at": "2026-12-03T00:05:11.134000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Smuldier Lam met Rijst Compleet 240 g",
+          "quantity": "240 g",
+          "price": 1.65,
+          "product_url": "https://www.jumbo.com/producten/smuldier-lam-met-rijst-compleet-240-g-704708ZK",
+          "product_id": "jumbo_704708ZK",
+          "base_product_id": "jumbo_704708ZK",
+          "extracted_at": "2026-12-03T00:05:15.750000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Grand'Italia Penne Tradizionali Pasta 500 g",
+          "quantity": "500 g",
+          "price": 1.95,
+          "product_url": "https://www.jumbo.com/producten/grand-italia-penne-tradizionali-pasta-500-g-505412ZK",
+          "product_id": "jumbo_505412ZK",
+          "base_product_id": "jumbo_505412ZK",
+          "extracted_at": "2026-12-03T00:05:11.031000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Grand'Italia Pasta Rigatoni Tradizionali 500 g",
+          "quantity": "500 g",
+          "price": 1.99,
+          "product_url": "https://www.jumbo.com/producten/grand-italia-pasta-rigatoni-tradizionali-500-g-707530ZK",
+          "product_id": "jumbo_707530ZK",
+          "base_product_id": "jumbo_707530ZK",
+          "extracted_at": "2026-12-03T00:05:11.032000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Gevulde Eieren Truffel 105 g",
+          "quantity": "105 g",
+          "price": 2.79,
+          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-truffel-105-g-751443CUP",
+          "product_id": "jumbo_751443CUP",
+          "base_product_id": "jumbo_751443CUP",
+          "extracted_at": "2026-12-03T00:05:10.383000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Gevulde Eieren Kerrie 105 g",
+          "quantity": "105 gram",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-kerrie-105-g-711326CUP",
+          "product_id": "jumbo_711326CUP",
+          "base_product_id": "jumbo_711326CUP",
+          "extracted_at": "2026-12-03T00:05:10.385000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Gevulde Eieren Pittig 105 g",
+          "quantity": "105 gram",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-pittig-105-g-711324CUP",
+          "product_id": "jumbo_711324CUP",
+          "base_product_id": "jumbo_711324CUP",
+          "extracted_at": "2026-12-03T00:05:10.405000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Gevulde Eieren Miso 105 g",
+          "quantity": "105 g",
+          "price": 2.79,
+          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-miso-105-g-751504CUP",
+          "product_id": "jumbo_751504CUP",
+          "base_product_id": "jumbo_751504CUP",
+          "extracted_at": "2026-12-03T00:05:10.407000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Special Selection Cantal Kaas ca. 158 g",
+          "quantity": "ca. 158 g",
+          "price": 3.63,
+          "product_url": "https://www.jumbo.com/producten/special-selection-cantal-kaas-ca-158-g-784809KGR",
+          "product_id": "jumbo_784809KGR",
+          "base_product_id": "jumbo_784809KGR",
+          "extracted_at": "2026-12-03T00:05:09.848000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Dip Kaas Pesto 100 g",
+          "quantity": "100 gram",
+          "price": 3.09,
+          "product_url": "https://www.jumbo.com/producten/jumbo-dip-kaas-pesto-100-g-614916CUP",
+          "product_id": "jumbo_614916CUP",
+          "base_product_id": "jumbo_614916CUP",
+          "extracted_at": "2026-12-03T00:05:10.384000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo's Camembert Hot Honey Kaas 159 g",
+          "quantity": "159 g",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-s-camembert-hot-honey-kaas-159-g-760285CUP",
+          "product_id": "jumbo_760285CUP",
+          "base_product_id": "jumbo_760285CUP",
+          "extracted_at": "2026-12-03T00:05:10.385000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo's Camembert Chimichurri Kaas 168 g",
+          "quantity": "168 g",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-s-camembert-chimichurri-kaas-168-g-760288CUP",
+          "product_id": "jumbo_760288CUP",
+          "base_product_id": "jumbo_760288CUP",
+          "extracted_at": "2026-12-03T00:05:10.387000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Kaas Pesto Rolletje 80 g",
+          "quantity": "80 g",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-kaas-pesto-rolletje-80-g-766675BAK",
+          "product_id": "jumbo_766675BAK",
+          "base_product_id": "jumbo_766675BAK",
+          "extracted_at": "2026-12-03T00:05:10.396000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Pesto Kaas Spread 90 g",
+          "quantity": "90 g",
+          "price": 2.09,
+          "product_url": "https://www.jumbo.com/producten/jumbo-pesto-kaas-spread-90-g-510400CUP",
+          "product_id": "jumbo_510400CUP",
+          "base_product_id": "jumbo_510400CUP",
+          "extracted_at": "2026-12-03T00:05:10.398000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo's Camembert Kers Pistache Kaas 180 g",
+          "quantity": "180 g",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-s-camembert-kers-pistache-kaas-180-g-760286CUP",
+          "product_id": "jumbo_760286CUP",
+          "base_product_id": "jumbo_760286CUP",
+          "extracted_at": "2026-12-03T00:05:10.401000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Salade Kaas 150 g",
+          "quantity": "150 g",
+          "price": 2.49,
+          "product_url": "https://www.jumbo.com/producten/jumbo-salade-kaas-150-g-407030BAK",
+          "product_id": "jumbo_407030BAK",
+          "base_product_id": "jumbo_407030BAK",
+          "extracted_at": "2026-12-03T00:05:10.402000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Plakjes Grillworst Kaas 100 g",
+          "quantity": "100 gram",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-plakjes-grillworst-kaas-100-g-626946CUP",
+          "product_id": "jumbo_626946CUP",
+          "base_product_id": "jumbo_626946CUP",
+          "extracted_at": "2026-12-03T00:05:10.405000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Salami met Parmezaanse Kaas 80 g",
+          "quantity": "80 g",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-salami-met-parmezaanse-kaas-80-g-610108PAK",
+          "product_id": "jumbo_610108PAK",
+          "base_product_id": "jumbo_610108PAK",
+          "extracted_at": "2026-12-03T00:05:10.414000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Olijven Witte Kaas 140 g",
+          "quantity": "140 g",
+          "price": 2.49,
+          "product_url": "https://www.jumbo.com/producten/jumbo-olijven-witte-kaas-140-g-620745CUP",
+          "product_id": "jumbo_620745CUP",
+          "base_product_id": "jumbo_620745CUP",
+          "extracted_at": "2026-12-03T00:05:10.414000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Rogge Snacks met Oude Kaas en Roomkaas 100 g",
+          "quantity": "100 g",
+          "price": 2.29,
+          "product_url": "https://www.jumbo.com/producten/jumbo-rogge-snacks-met-oude-kaas-en-roomkaas-100-g-780590CUP",
+          "product_id": "jumbo_780590CUP",
+          "base_product_id": "jumbo_780590CUP",
+          "extracted_at": "2026-12-03T00:05:10.415000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Hak Kikkererwten 190 g",
+          "quantity": "190 g",
+          "price": 1.09,
+          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-190-g-599243PAK",
+          "product_id": "jumbo_599243PAK",
+          "base_product_id": "jumbo_599243PAK",
+          "extracted_at": "2026-12-03T00:05:06.070000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Hak Kikkererwten 380 g",
+          "quantity": "380 g",
+          "price": 1.49,
+          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-380-g-599258PAK",
+          "product_id": "jumbo_599258PAK",
+          "base_product_id": "jumbo_599258PAK",
+          "extracted_at": "2026-12-03T00:05:06.072000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Hak Kikkererwten 225g",
+          "quantity": "225g",
+          "price": 2.19,
+          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-225g-517749ZK",
+          "product_id": "jumbo_517749ZK",
+          "base_product_id": "jumbo_517749ZK",
+          "extracted_at": "2026-12-03T00:05:06.066000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Hak Kikkererwten & Lupine Mix 225 g",
+          "quantity": "225 g",
+          "price": 2.79,
+          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-lupine-mix-225-g-633407ZK",
+          "product_id": "jumbo_633407ZK",
+          "base_product_id": "jumbo_633407ZK",
+          "extracted_at": "2026-12-03T00:05:06.069000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Kruidnoten Wit & Kokos 200 g",
+          "quantity": "200 g",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-kruidnoten-wit-kokos-200-g-758694ZK",
+          "product_id": "jumbo_758694ZK",
+          "base_product_id": "jumbo_758694ZK",
+          "extracted_at": "2026-12-03T00:05:11.727000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "L'Oréal Paris Elvive Extraordinary Oil Kokos Niet-Verzwarende Conditioner 200 ml",
+          "quantity": "200 ml",
+          "price": 7.59,
+          "product_url": "https://www.jumbo.com/producten/l-oreal-paris-elvive-extraordinary-oil-kokos-niet-verzwarende-conditioner-200-ml-684403FLS",
+          "product_id": "jumbo_684403FLS",
+          "base_product_id": "jumbo_684403FLS",
+          "extracted_at": "2026-12-03T00:05:16.455000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Robijn Collections Wasverzachter Kokos 765 ml",
+          "quantity": "765 ml",
+          "price": 7.89,
+          "product_url": "https://www.jumbo.com/producten/robijn-collections-wasverzachter-kokos-765-ml-688524FLS",
+          "product_id": "jumbo_688524FLS",
+          "base_product_id": "jumbo_688524FLS",
+          "extracted_at": "2026-12-03T00:05:17.431000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "HAK mild Mexicaans gekruid Burrito schotel met kidneybonen, wortel & doperwten 550g",
+          "quantity": "550 g",
+          "price": 3.29,
+          "product_url": "https://www.jumbo.com/producten/hak-mild-mexicaans-gekruid-burrito-schotel-met-kidneybonen-wortel-doperwten-550g-577149ZK",
+          "product_id": "jumbo_577149ZK",
+          "base_product_id": "jumbo_577149ZK",
+          "extracted_at": "2026-12-03T00:05:06.060000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Rolletje Salami met Kruidenroomkaas 80 g",
+          "quantity": "80 g",
+          "price": 3.09,
+          "product_url": "https://www.jumbo.com/producten/jumbo-rolletje-salami-met-kruidenroomkaas-80-g-693996CUP",
+          "product_id": "jumbo_693996CUP",
+          "base_product_id": "jumbo_693996CUP",
+          "extracted_at": "2026-12-03T00:05:10.375000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Wapenaer Goudse Kaas Oud 48+ Stuk ca. 386 g",
+          "quantity": "ca. 386 g",
+          "price": 9.07,
+          "product_url": "https://www.jumbo.com/producten/wapenaer-goudse-kaas-oud-48-stuk-ca-386-g-584558KGR",
+          "product_id": "jumbo_584558KGR",
+          "base_product_id": "jumbo_584558KGR",
+          "extracted_at": "2026-12-03T00:05:06.001000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Pringles Zure Room & Uien 165 g",
+          "quantity": "165 g",
+          "price": 2.79,
+          "product_url": "https://www.jumbo.com/producten/pringles-zure-room-uien-165-g-652384BUS",
+          "product_id": "jumbo_652384BUS",
+          "base_product_id": "jumbo_652384BUS",
+          "extracted_at": "2026-12-03T00:05:12.340000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Zure Room Balsamico Zwarte Knoflook 110 g",
+          "quantity": "110 g",
+          "price": 2.49,
+          "product_url": "https://www.jumbo.com/producten/jumbo-zure-room-balsamico-zwarte-knoflook-110-g-785154BAK",
+          "product_id": "jumbo_785154BAK",
+          "base_product_id": "jumbo_785154BAK",
+          "extracted_at": "2026-12-03T00:05:10.397000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "La Place Kruiden Roomkaas met Crème Fraîche, Bieslook & Peterselie 120 g",
+          "quantity": "120 gram",
+          "price": 2.49,
+          "product_url": "https://www.jumbo.com/producten/la-place-kruiden-roomkaas-met-creme-fraiche-bieslook-peterselie-120-g-544636BAK",
+          "product_id": "jumbo_544636BAK",
+          "base_product_id": "jumbo_544636BAK",
+          "extracted_at": "2026-12-03T00:05:10.391000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Jumbo Trio Dip Rode Pesto, Crème Fraîche, Basilicumaioli 180 g",
+          "quantity": "180 g",
+          "price": 2.99,
+          "product_url": "https://www.jumbo.com/producten/jumbo-trio-dip-rode-pesto-creme-fraiche-basilicumaioli-180-g-795607BAK",
+          "product_id": "jumbo_795607BAK",
+          "base_product_id": "jumbo_795607BAK",
+          "extracted_at": "2026-12-03T00:05:10.416000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -1977,36 +2205,6 @@
           "source": "PrijsProfeet product search"
         },
         {
-          "name": "HAK mild Mexicaans gekruid Burrito schotel met kidneybonen, wortel & doperwten 550g",
-          "quantity": "550 g",
-          "price": 3.29,
-          "product_url": "https://www.jumbo.com/producten/hak-mild-mexicaans-gekruid-burrito-schotel-met-kidneybonen-wortel-doperwten-550g-577149ZK",
-          "product_id": "jumbo_577149ZK",
-          "base_product_id": "jumbo_577149ZK",
-          "extracted_at": "2026-12-02T00:05:06.097000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Gourmet Mini Kipfilet 120 g",
-          "quantity": "120 g",
-          "price": 3.0,
-          "product_url": "https://www.jumbo.com/producten/jumbo-gourmet-mini-kipfilet-120-g-697225TRA",
-          "product_id": "jumbo_697225TRA",
-          "base_product_id": "jumbo_697225TRA",
-          "extracted_at": "2026-12-02T00:05:06.365000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Mini Kipfilet Lapjes Gemarineerd 130g",
-          "quantity": "130g",
-          "price": 3.0,
-          "product_url": "https://www.jumbo.com/producten/jumbo-mini-kipfilet-lapjes-gemarineerd-130g-767377TRA",
-          "product_id": "jumbo_767377TRA",
-          "base_product_id": "jumbo_767377TRA",
-          "extracted_at": "2026-12-02T00:05:06.365000",
-          "source": "PrijsProfeet product search"
-        },
-        {
           "name": "Jumbo Scharrel Kipfilet 120 g",
           "quantity": "120 g",
           "price": 2.89,
@@ -2014,306 +2212,6 @@
           "product_id": "jumbo_714364STK",
           "base_product_id": "jumbo_714364STK",
           "extracted_at": "2026-12-02T00:05:11.645000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Broccoli 500 g",
-          "quantity": "500 g",
-          "price": 1.35,
-          "product_url": "https://www.jumbo.com/producten/jumbo-broccoli-500-g-479521STK",
-          "product_id": "jumbo_479521STK",
-          "base_product_id": "jumbo_479521STK",
-          "extracted_at": "2026-12-02T00:05:07.819000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Stamppot Bloemkool Broccoli met Gehaktballen in Jus 500 g",
-          "quantity": "500 g",
-          "price": 4.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-stamppot-bloemkool-broccoli-met-gehaktballen-in-jus-500-g-712067TRA",
-          "product_id": "jumbo_712067TRA",
-          "base_product_id": "jumbo_712067TRA",
-          "extracted_at": "2026-12-02T00:05:07.843000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Biologische Trostomaten 500 g",
-          "quantity": "500 g",
-          "price": 3.29,
-          "product_url": "https://www.jumbo.com/producten/jumbo-biologische-trostomaten-500-g-159526PAK",
-          "product_id": "jumbo_159526PAK",
-          "base_product_id": "jumbo_159526PAK",
-          "extracted_at": "2026-12-02T00:05:07.837000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Heinz Tomaten Polpa 400g",
-          "quantity": "400g",
-          "price": 1.39,
-          "product_url": "https://www.jumbo.com/producten/heinz-tomaten-polpa-400g-753584BLK",
-          "product_id": "jumbo_753584BLK",
-          "base_product_id": "jumbo_753584BLK",
-          "extracted_at": "2026-12-02T00:05:11.586000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Smuldier Lam met Rijst Compleet 240 g",
-          "quantity": "240 g",
-          "price": 1.65,
-          "product_url": "https://www.jumbo.com/producten/smuldier-lam-met-rijst-compleet-240-g-704708ZK",
-          "product_id": "jumbo_704708ZK",
-          "base_product_id": "jumbo_704708ZK",
-          "extracted_at": "2026-12-02T00:05:16.981000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Grand'Italia Penne Tradizionali Pasta 500 g",
-          "quantity": "500 g",
-          "price": 1.95,
-          "product_url": "https://www.jumbo.com/producten/grand-italia-penne-tradizionali-pasta-500-g-505412ZK",
-          "product_id": "jumbo_505412ZK",
-          "base_product_id": "jumbo_505412ZK",
-          "extracted_at": "2026-12-02T00:05:11.698000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Grand'Italia Pasta Rigatoni Tradizionali 500 g",
-          "quantity": "500 g",
-          "price": 1.99,
-          "product_url": "https://www.jumbo.com/producten/grand-italia-pasta-rigatoni-tradizionali-500-g-707530ZK",
-          "product_id": "jumbo_707530ZK",
-          "base_product_id": "jumbo_707530ZK",
-          "extracted_at": "2026-12-02T00:05:11.699000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Gevulde Eieren Truffel 105 g",
-          "quantity": "105 g",
-          "price": 2.79,
-          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-truffel-105-g-751443CUP",
-          "product_id": "jumbo_751443CUP",
-          "base_product_id": "jumbo_751443CUP",
-          "extracted_at": "2026-12-02T00:05:10.845000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Gevulde Eieren Kerrie 105 g",
-          "quantity": "105 gram",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-kerrie-105-g-711326CUP",
-          "product_id": "jumbo_711326CUP",
-          "base_product_id": "jumbo_711326CUP",
-          "extracted_at": "2026-12-02T00:05:10.847000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Gevulde Eieren Pittig 105 g",
-          "quantity": "105 gram",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-pittig-105-g-711324CUP",
-          "product_id": "jumbo_711324CUP",
-          "base_product_id": "jumbo_711324CUP",
-          "extracted_at": "2026-12-02T00:05:10.874000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Gevulde Eieren Miso 105 g",
-          "quantity": "105 g",
-          "price": 2.79,
-          "product_url": "https://www.jumbo.com/producten/jumbo-gevulde-eieren-miso-105-g-751504CUP",
-          "product_id": "jumbo_751504CUP",
-          "base_product_id": "jumbo_751504CUP",
-          "extracted_at": "2026-12-02T00:05:10.876000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Special Selection Cantal Kaas ca. 158 g",
-          "quantity": "ca. 158 g",
-          "price": 3.63,
-          "product_url": "https://www.jumbo.com/producten/special-selection-cantal-kaas-ca-158-g-784809KGR",
-          "product_id": "jumbo_784809KGR",
-          "base_product_id": "jumbo_784809KGR",
-          "extracted_at": "2026-12-02T00:05:10.429000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Dip Kaas Pesto 100 g",
-          "quantity": "100 gram",
-          "price": 3.09,
-          "product_url": "https://www.jumbo.com/producten/jumbo-dip-kaas-pesto-100-g-614916CUP",
-          "product_id": "jumbo_614916CUP",
-          "base_product_id": "jumbo_614916CUP",
-          "extracted_at": "2026-12-02T00:05:10.847000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo's Camembert Hot Honey Kaas 159 g",
-          "quantity": "159 g",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-s-camembert-hot-honey-kaas-159-g-760285CUP",
-          "product_id": "jumbo_760285CUP",
-          "base_product_id": "jumbo_760285CUP",
-          "extracted_at": "2026-12-02T00:05:10.847000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo's Camembert Chimichurri Kaas 168 g",
-          "quantity": "168 g",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-s-camembert-chimichurri-kaas-168-g-760288CUP",
-          "product_id": "jumbo_760288CUP",
-          "base_product_id": "jumbo_760288CUP",
-          "extracted_at": "2026-12-02T00:05:10.850000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Kaas Pesto Rolletje 80 g",
-          "quantity": "80 g",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-kaas-pesto-rolletje-80-g-766675BAK",
-          "product_id": "jumbo_766675BAK",
-          "base_product_id": "jumbo_766675BAK",
-          "extracted_at": "2026-12-02T00:05:10.861000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Pesto Kaas Spread 90 g",
-          "quantity": "90 g",
-          "price": 2.09,
-          "product_url": "https://www.jumbo.com/producten/jumbo-pesto-kaas-spread-90-g-510400CUP",
-          "product_id": "jumbo_510400CUP",
-          "base_product_id": "jumbo_510400CUP",
-          "extracted_at": "2026-12-02T00:05:10.864000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo's Camembert Kers Pistache Kaas 180 g",
-          "quantity": "180 g",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-s-camembert-kers-pistache-kaas-180-g-760286CUP",
-          "product_id": "jumbo_760286CUP",
-          "base_product_id": "jumbo_760286CUP",
-          "extracted_at": "2026-12-02T00:05:10.868000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Salade Kaas 150 g",
-          "quantity": "150 g",
-          "price": 2.49,
-          "product_url": "https://www.jumbo.com/producten/jumbo-salade-kaas-150-g-407030BAK",
-          "product_id": "jumbo_407030BAK",
-          "base_product_id": "jumbo_407030BAK",
-          "extracted_at": "2026-12-02T00:05:10.870000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Plakjes Grillworst Kaas 100 g",
-          "quantity": "100 gram",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-plakjes-grillworst-kaas-100-g-626946CUP",
-          "product_id": "jumbo_626946CUP",
-          "base_product_id": "jumbo_626946CUP",
-          "extracted_at": "2026-12-02T00:05:10.874000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Salami met Parmezaanse Kaas 80 g",
-          "quantity": "80 g",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-salami-met-parmezaanse-kaas-80-g-610108PAK",
-          "product_id": "jumbo_610108PAK",
-          "base_product_id": "jumbo_610108PAK",
-          "extracted_at": "2026-12-02T00:05:10.884000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Olijven Witte Kaas 140 g",
-          "quantity": "140 g",
-          "price": 2.49,
-          "product_url": "https://www.jumbo.com/producten/jumbo-olijven-witte-kaas-140-g-620745CUP",
-          "product_id": "jumbo_620745CUP",
-          "base_product_id": "jumbo_620745CUP",
-          "extracted_at": "2026-12-02T00:05:10.885000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Rogge Snacks met Oude Kaas en Roomkaas 100 g",
-          "quantity": "100 g",
-          "price": 2.29,
-          "product_url": "https://www.jumbo.com/producten/jumbo-rogge-snacks-met-oude-kaas-en-roomkaas-100-g-780590CUP",
-          "product_id": "jumbo_780590CUP",
-          "base_product_id": "jumbo_780590CUP",
-          "extracted_at": "2026-12-02T00:05:10.885000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten 190 g",
-          "quantity": "190 g",
-          "price": 1.09,
-          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-190-g-599243PAK",
-          "product_id": "jumbo_599243PAK",
-          "base_product_id": "jumbo_599243PAK",
-          "extracted_at": "2026-12-02T00:05:06.102000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten 380 g",
-          "quantity": "380 g",
-          "price": 1.49,
-          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-380-g-599258PAK",
-          "product_id": "jumbo_599258PAK",
-          "base_product_id": "jumbo_599258PAK",
-          "extracted_at": "2026-12-02T00:05:06.102000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten 225g",
-          "quantity": "225g",
-          "price": 2.19,
-          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-225g-517749ZK",
-          "product_id": "jumbo_517749ZK",
-          "base_product_id": "jumbo_517749ZK",
-          "extracted_at": "2026-12-02T00:05:06.100000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten & Lupine Mix 225 g",
-          "quantity": "225 g",
-          "price": 2.79,
-          "product_url": "https://www.jumbo.com/producten/hak-kikkererwten-lupine-mix-225-g-633407ZK",
-          "product_id": "jumbo_633407ZK",
-          "base_product_id": "jumbo_633407ZK",
-          "extracted_at": "2026-12-02T00:05:06.101000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Kruidnoten Wit & Kokos 200 g",
-          "quantity": "200 g",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/jumbo-kruidnoten-wit-kokos-200-g-758694ZK",
-          "product_id": "jumbo_758694ZK",
-          "base_product_id": "jumbo_758694ZK",
-          "extracted_at": "2026-12-02T00:05:12.428000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "L'Oréal Paris Elvive Extraordinary Oil Kokos Niet-Verzwarende Conditioner 200 ml",
-          "quantity": "200 ml",
-          "price": 7.59,
-          "product_url": "https://www.jumbo.com/producten/l-oreal-paris-elvive-extraordinary-oil-kokos-niet-verzwarende-conditioner-200-ml-684403FLS",
-          "product_id": "jumbo_684403FLS",
-          "base_product_id": "jumbo_684403FLS",
-          "extracted_at": "2026-12-02T00:05:17.741000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Robijn Collections Wasverzachter Kokos 765 ml",
-          "quantity": "765 ml",
-          "price": 7.89,
-          "product_url": "https://www.jumbo.com/producten/robijn-collections-wasverzachter-kokos-765-ml-688524FLS",
-          "product_id": "jumbo_688524FLS",
-          "base_product_id": "jumbo_688524FLS",
-          "extracted_at": "2026-12-02T00:05:18.535000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -3045,202 +2943,93 @@
           "base_product_id": "jumbo_578023CUP",
           "extracted_at": "2026-11-30T00:05:15.250000",
           "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Foodmaker Maaltijd Bowl Rigatoni Chicken Tomato 375g",
-          "quantity": "375g",
-          "price": 6.49,
-          "product_url": "https://www.jumbo.com/producten/foodmaker-maaltijd-bowl-rigatoni-chicken-tomato-375g-773043BAK",
-          "product_id": "jumbo_773043BAK",
-          "base_product_id": "jumbo_773043BAK",
-          "extracted_at": "2026-11-29T00:05:10.457000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Foodmaker Maaltijd Pro Rigatoni Chicken Pesto 375g",
-          "quantity": "375g",
-          "price": 6.49,
-          "product_url": "https://www.jumbo.com/producten/foodmaker-maaltijd-pro-rigatoni-chicken-pesto-375g-772994BAK",
-          "product_id": "jumbo_772994BAK",
-          "base_product_id": "jumbo_772994BAK",
-          "extracted_at": "2026-11-29T00:05:10.459000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Grand'Italia Farfalle Tradizionali 500 g",
-          "quantity": "500 g",
-          "price": 1.99,
-          "product_url": "https://www.jumbo.com/producten/grand-italia-farfalle-tradizionali-500-g-504033ZK",
-          "product_id": "jumbo_504033ZK",
-          "base_product_id": "jumbo_504033ZK",
-          "extracted_at": "2026-11-29T00:05:25.343000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo's Dip met Feta 130 g",
-          "quantity": "130 g",
-          "price": 2.49,
-          "product_url": "https://www.jumbo.com/producten/jumbo-s-dip-met-feta-130-g-743290CUP",
-          "product_id": "jumbo_743290CUP",
-          "base_product_id": "jumbo_743290CUP",
-          "extracted_at": "2026-11-29T00:05:13.518000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo's Dip Feta met Gegrilde Paprika 130 g",
-          "quantity": "130 g",
-          "price": 2.49,
-          "product_url": "https://www.jumbo.com/producten/jumbo-s-dip-feta-met-gegrilde-paprika-130-g-717982BAK",
-          "product_id": "jumbo_717982BAK",
-          "base_product_id": "jumbo_717982BAK",
-          "extracted_at": "2026-11-29T00:05:13.521000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Foodmaker Bowl Chicken Feta 305g",
-          "quantity": "305g",
-          "price": 5.99,
-          "product_url": "https://www.jumbo.com/producten/foodmaker-bowl-chicken-feta-305g-773090BAK",
-          "product_id": "jumbo_773090BAK",
-          "base_product_id": "jumbo_773090BAK",
-          "extracted_at": "2026-11-29T00:05:10.457000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Foodmaker Bowl Falafel Feta Salade 370g",
-          "quantity": "370g",
-          "price": 5.99,
-          "product_url": "https://www.jumbo.com/producten/foodmaker-bowl-falafel-feta-salade-370g-784753BAK",
-          "product_id": "jumbo_784753BAK",
-          "base_product_id": "jumbo_784753BAK",
-          "extracted_at": "2026-11-29T00:05:10.460000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Philadelphia Feta Roomkaas 175gr",
-          "quantity": "175gr",
-          "price": 2.99,
-          "product_url": "https://www.jumbo.com/producten/philadelphia-feta-roomkaas-175gr-688662CUP",
-          "product_id": "jumbo_688662CUP",
-          "base_product_id": "jumbo_688662CUP",
-          "extracted_at": "2026-11-29T00:05:24.364000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Muscle Meat High Protein Meals Pasta Mozzarella 450 g",
-          "quantity": "450 Gram",
-          "price": 6.99,
-          "product_url": "https://www.jumbo.com/producten/muscle-meat-high-protein-meals-pasta-mozzarella-450-g-754533TRA",
-          "product_id": "jumbo_754533TRA",
-          "base_product_id": "jumbo_754533TRA",
-          "extracted_at": "2026-11-29T00:05:17.653000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Rolletje Salami met Kruidenroomkaas 80 g",
-          "quantity": "80 g",
-          "price": 3.09,
-          "product_url": "https://www.jumbo.com/producten/jumbo-rolletje-salami-met-kruidenroomkaas-80-g-693996CUP",
-          "product_id": "jumbo_693996CUP",
-          "base_product_id": "jumbo_693996CUP",
-          "extracted_at": "2026-11-29T00:05:13.486000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Stuks Jong 640 g",
-          "quantity": "0.633 kg",
-          "price": 7.5,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-stuks-jong-640-g-723803STK",
-          "product_id": "jumbo_723803STK",
-          "base_product_id": "jumbo_723803STK",
-          "extracted_at": "2026-11-29T00:05:08.908000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Jong Stuk ca. 410 g",
-          "quantity": "0.418 KG",
-          "price": 5.0,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-jong-stuk-ca-410-g-723804STK",
-          "product_id": "jumbo_723804STK",
-          "base_product_id": "jumbo_723804STK",
-          "extracted_at": "2026-11-29T00:05:08.908000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Belegen Stuk ca. 350 g",
-          "quantity": "ca. 350 g",
-          "price": 5.0,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-belegen-stuk-ca-350-g-723783STK",
-          "product_id": "jumbo_723783STK",
-          "base_product_id": "jumbo_723783STK",
-          "extracted_at": "2026-11-29T00:05:08.908000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Belegen Stuk ca. 580 g",
-          "quantity": "ca. 580 g",
-          "price": 7.5,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-belegen-stuk-ca-580-g-723784STK",
-          "product_id": "jumbo_723784STK",
-          "base_product_id": "jumbo_723784STK",
-          "extracted_at": "2026-11-29T00:05:08.908000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Jong Belegen Stuk ca. 380 g",
-          "quantity": "ca. 380 g",
-          "price": 5.0,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-jong-belegen-stuk-ca-380-g-723781STK",
-          "product_id": "jumbo_723781STK",
-          "base_product_id": "jumbo_723781STK",
-          "extracted_at": "2026-11-29T00:05:08.907000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Extra Belegen Stuk ca. 340 g",
-          "quantity": "ca. 340 g",
-          "price": 5.0,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-extra-belegen-stuk-ca-340-g-723785STK",
-          "product_id": "jumbo_723785STK",
-          "base_product_id": "jumbo_723785STK",
-          "extracted_at": "2026-11-29T00:05:08.908000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Jong Belegen Stuk ca. 600 g",
-          "quantity": "0.605 kg",
-          "price": 7.5,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-jong-belegen-stuk-ca-600-g-723782STK",
-          "product_id": "jumbo_723782STK",
-          "base_product_id": "jumbo_723782STK",
-          "extracted_at": "2026-11-29T00:05:08.907000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Goudse Kaas 48+ Jong Belegen met Komijn Stuk ca. 350 g",
-          "quantity": "ca. 350 g",
-          "price": 5.0,
-          "product_url": "https://www.jumbo.com/producten/jumbo-goudse-kaas-48-jong-belegen-met-komijn-stuk-ca-350-g-723786STK",
-          "product_id": "jumbo_723786STK",
-          "base_product_id": "jumbo_723786STK",
-          "extracted_at": "2026-11-29T00:05:08.908000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Jumbo Oude Kaas Salade 200 g",
-          "quantity": "200 g",
-          "price": 2.89,
-          "product_url": "https://www.jumbo.com/producten/jumbo-oude-kaas-salade-200-g-522951CUP",
-          "product_id": "jumbo_522951CUP",
-          "base_product_id": "jumbo_522951CUP",
-          "extracted_at": "2026-11-29T00:05:12.961000",
-          "source": "PrijsProfeet product search"
         }
       ]
     },
     "AH": {
-      "updated_at": "2026-12-02T03:07:56.634575+00:00",
+      "updated_at": "2026-12-03T07:52:49.927858+00:00",
       "deals": [
+        {
+          "product_id": "ah_wi628055_2026-11-30",
+          "base_product_id": "ah_wi628055",
+          "ean": "8715700245164",
+          "quantity": "350 g",
+          "product_url": "https://www.ah.nl/producten/product/wi628055/heinz-pastasaus-mascarpone-grana-padano",
+          "promotion_type": "percentage",
+          "multi_buy_quantity": null,
+          "multi_buy_price": null,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "Heinz Pastasaus mascarpone grana padano",
+          "discount": "50.2% korting",
+          "price": 1.64,
+          "original_price": 3.29,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "grana padano",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi552780_2026-11-30",
+          "base_product_id": "ah_wi552780",
+          "ean": "8718907764995",
+          "quantity": "250 g",
+          "product_url": "https://www.ah.nl/producten/product/wi552780/ah-mezzelune-con-mozzarella",
+          "promotion_type": "one_plus_one",
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 2.99,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "AH Mezzelune con mozzarella",
+          "discount": "50% korting",
+          "price": 1.5,
+          "original_price": 2.99,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi606901_2026-11-30",
+          "base_product_id": "ah_wi606901",
+          "ean": "8721317744259",
+          "quantity": "72 g",
+          "product_url": "https://www.ah.nl/producten/product/wi606901/knorr-good-pasta-tomaat-mozzarella",
+          "promotion_type": "one_plus_one",
+          "multi_buy_quantity": 4,
+          "multi_buy_price": 4.38,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "Knorr Good pasta tomaat mozzarella",
+          "discount": "50% korting",
+          "price": 1.09,
+          "original_price": 2.19,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
         {
           "product_id": "ah_wi606900_2026-11-30",
           "base_product_id": "ah_wi606900",
@@ -3265,7 +3054,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "broccoli",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3292,7 +3081,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3319,15 +3108,69 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
-          "product_id": "ah_wi605177_2026-11-30",
-          "base_product_id": "ah_wi605177",
-          "ean": "8719587262757",
-          "quantity": "100 g",
-          "product_url": "https://www.ah.nl/producten/product/wi605177/ah-dadels-roomkaas",
+          "product_id": "ah_wi607314_2026-11-30",
+          "base_product_id": "ah_wi607314",
+          "ean": "4009233004331",
+          "quantity": "195 g",
+          "product_url": "https://www.ah.nl/producten/product/wi607314/wagner-airfryer-snack-mozzarella",
+          "promotion_type": "one_plus_one",
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 2.89,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "Wagner Airfryer snack mozzarella",
+          "discount": "50% korting",
+          "price": 1.45,
+          "original_price": 2.89,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi167318_2026-11-30",
+          "base_product_id": "ah_wi167318",
+          "ean": "4009233014446",
+          "quantity": "270 g",
+          "product_url": "https://www.ah.nl/producten/product/wi167318/wagner-piccolinis-mini-pizza-tomaat-mozzarella",
+          "promotion_type": "one_plus_one",
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 3.69,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "Wagner Piccolinis mini pizza tomaat mozzarella",
+          "discount": "50% korting",
+          "price": 1.84,
+          "original_price": 3.69,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi481864_2026-11-30",
+          "base_product_id": "ah_wi481864",
+          "ean": "8718907294973",
+          "quantity": "122 g",
+          "product_url": "https://www.ah.nl/producten/product/wi481864/ah-wrap-kruidenroomkaas-ham",
           "promotion_type": "multi_buy",
           "multi_buy_quantity": 3,
           "multi_buy_price": 5.99,
@@ -3339,14 +3182,14 @@
           "valid_until_estimated": null,
           "card_required": true,
           "personal_offer": false,
-          "name": "AH Dadels roomkaas",
-          "discount": "42.79% korting",
+          "name": "AH Wrap kruidenroomkaas ham",
+          "discount": "45.89% korting",
           "price": 2.0,
-          "original_price": 3.49,
+          "original_price": 3.69,
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
-          "source_term": "dadels",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "source_term": "kruidenroomkaas",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3373,7 +3216,34 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "eieren",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi565956_2026-11-30",
+          "base_product_id": "ah_wi565956",
+          "ean": "8710861914492",
+          "quantity": "230 g",
+          "product_url": "https://www.ah.nl/producten/product/wi565956/mora-oven-en-airfryer-mozzarella-cheese-bites",
+          "promotion_type": "one_plus_one",
+          "multi_buy_quantity": 3,
+          "multi_buy_price": 10.58,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "Mora Oven & airfryer mozzarella cheese bites",
+          "discount": "33.33% korting",
+          "price": 3.53,
+          "original_price": 5.29,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3400,61 +3270,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "ah_wi605092_2026-11-30",
-          "base_product_id": "ah_wi605092",
-          "ean": "8719587263198",
-          "quantity": "100 g",
-          "product_url": "https://www.ah.nl/producten/product/wi605092/ah-gehaktballetjes-naturel",
-          "promotion_type": "multi_buy",
-          "multi_buy_quantity": 3,
-          "multi_buy_price": 5.99,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": false,
-          "online_only": false,
-          "valid_until_estimated": null,
-          "card_required": true,
-          "personal_offer": false,
-          "name": "AH Gehaktballetjes naturel",
-          "discount": "33.22% korting",
-          "price": 2.0,
-          "original_price": 2.99,
-          "valid_from": "2026-11-30",
-          "valid_until": "2026-12-06",
-          "source_term": "gehaktballetjes",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "ah_wi605093_2026-11-30",
-          "base_product_id": "ah_wi605093",
-          "ean": "8719587263235",
-          "quantity": "100 g",
-          "product_url": "https://www.ah.nl/producten/product/wi605093/ah-gehaktballetjes-pikant",
-          "promotion_type": "multi_buy",
-          "multi_buy_quantity": 3,
-          "multi_buy_price": 5.99,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": false,
-          "online_only": false,
-          "valid_until_estimated": null,
-          "card_required": true,
-          "personal_offer": false,
-          "name": "AH Gehaktballetjes pikant",
-          "discount": "33.22% korting",
-          "price": 2.0,
-          "original_price": 2.99,
-          "valid_from": "2026-11-30",
-          "valid_until": "2026-12-06",
-          "source_term": "gehaktballetjes",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3481,7 +3297,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3508,18 +3324,18 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
-          "product_id": "ah_wi478021_2026-11-30",
-          "base_product_id": "ah_wi478021",
-          "ean": "8718907234788",
-          "quantity": "155 g",
-          "product_url": "https://www.ah.nl/producten/product/wi478021/ah-franse-roombrie-60",
+          "product_id": "ah_wi232019_2026-11-30",
+          "base_product_id": "ah_wi232019",
+          "ean": "8719587066584",
+          "quantity": "130 g",
+          "product_url": "https://www.ah.nl/producten/product/wi232019/ah-franse-gruyere-geraspt",
           "promotion_type": "multi_buy",
-          "multi_buy_quantity": 3,
-          "multi_buy_price": 6.0,
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 5.0,
           "loyalty_program": null,
           "loyalty_price": null,
           "max_per_customer": null,
@@ -3528,14 +3344,14 @@
           "valid_until_estimated": null,
           "card_required": true,
           "personal_offer": false,
-          "name": "AH Franse roombrie 60+",
-          "discount": "27.27% korting",
-          "price": 2.0,
-          "original_price": 2.75,
+          "name": "AH Franse gruyere geraspt",
+          "discount": "27.54% korting",
+          "price": 2.5,
+          "original_price": 3.45,
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
-          "source_term": "brie",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "source_term": "gruyere",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3562,7 +3378,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3589,7 +3405,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3620,6 +3436,33 @@
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
+          "product_id": "ah_wi625413_2026-11-30",
+          "base_product_id": "ah_wi625413",
+          "ean": "8019873320001",
+          "quantity": "375 ml",
+          "product_url": "https://www.ah.nl/producten/product/wi625413/fantini-pecorino",
+          "promotion_type": "percentage",
+          "multi_buy_quantity": null,
+          "multi_buy_price": null,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "Fantini Pecorino",
+          "discount": "25.1% korting",
+          "price": 2.99,
+          "original_price": 3.99,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "pecorino",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
           "product_id": "ah_wi508038_2026-11-30",
           "base_product_id": "ah_wi508038",
           "ean": "8718907509961",
@@ -3643,7 +3486,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3670,7 +3513,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3697,7 +3540,34 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi610800_2026-11-30",
+          "base_product_id": "ah_wi610800",
+          "ean": "8719587296073",
+          "quantity": "270 g",
+          "product_url": "https://www.ah.nl/producten/product/wi610800/ah-m-mozzarella-parelcouscous",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 7.0,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": null,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "AH M mozzarella parelcouscous",
+          "discount": "22.05% korting",
+          "price": 3.5,
+          "original_price": 4.49,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3724,7 +3594,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "broccoli",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3778,7 +3648,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "tomaten",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3832,7 +3702,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3859,7 +3729,34 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi155467_2026-11-30",
+          "base_product_id": "ah_wi155467",
+          "ean": "8710400502685",
+          "quantity": "450 g",
+          "product_url": "https://www.ah.nl/producten/product/wi155467/ah-tomaat-mozzarella-l",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 8.99,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "AH Tomaat mozzarella L",
+          "discount": "18.12% korting",
+          "price": 4.5,
+          "original_price": 5.49,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3886,7 +3783,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3913,34 +3810,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "ah_wi461581_2026-11-30",
-          "base_product_id": "ah_wi461581",
-          "ean": "8718906776951",
-          "quantity": "90 g",
-          "product_url": "https://www.ah.nl/producten/product/wi461581/ah-knijpfruit-mango-zoete-aardappel-6m",
-          "promotion_type": "one_plus_one",
-          "multi_buy_quantity": 6,
-          "multi_buy_price": 4.95,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": false,
-          "online_only": false,
-          "valid_until_estimated": null,
-          "card_required": true,
-          "personal_offer": false,
-          "name": "AH Knijpfruit mango zoete aardappel 6m+",
-          "discount": "16.67% korting",
-          "price": 0.83,
-          "original_price": 0.99,
-          "valid_from": "2026-11-30",
-          "valid_until": "2026-12-06",
-          "source_term": "aardappelen",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -3967,7 +3837,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4021,7 +3891,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "aardappelen",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4048,7 +3918,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4075,7 +3945,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4102,7 +3972,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4129,7 +3999,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4156,7 +4026,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4183,7 +4053,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4210,7 +4080,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4237,61 +4107,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "ah_wi620799_2026-11-30",
-          "base_product_id": "ah_wi620799",
-          "ean": "8719587465066",
-          "quantity": "375 g",
-          "product_url": "https://www.ah.nl/producten/product/wi620799/ah-ovenschotel-gehaktballetjes-satesaus",
-          "promotion_type": "multi_buy",
-          "multi_buy_quantity": 2,
-          "multi_buy_price": 12.0,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": false,
-          "online_only": false,
-          "valid_until_estimated": null,
-          "card_required": true,
-          "personal_offer": false,
-          "name": "AH Ovenschotel gehaktballetjes satesaus",
-          "discount": "14.16% korting",
-          "price": 6.0,
-          "original_price": 6.99,
-          "valid_from": "2026-11-30",
-          "valid_until": "2026-12-06",
-          "source_term": "gehaktballetjes",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
-          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
-        },
-        {
-          "product_id": "ah_wi620800_2026-11-30",
-          "base_product_id": "ah_wi620800",
-          "ean": "8719587465073",
-          "quantity": "400 g",
-          "product_url": "https://www.ah.nl/producten/product/wi620800/ah-ovenschotel-gehaktballetjes-tomatensaus",
-          "promotion_type": "multi_buy",
-          "multi_buy_quantity": 2,
-          "multi_buy_price": 12.0,
-          "loyalty_program": null,
-          "loyalty_price": null,
-          "max_per_customer": null,
-          "in_store_only": false,
-          "online_only": false,
-          "valid_until_estimated": null,
-          "card_required": true,
-          "personal_offer": false,
-          "name": "AH Ovenschotel gehaktballetjes tomatensaus",
-          "discount": "14.16% korting",
-          "price": 6.0,
-          "original_price": 6.99,
-          "valid_from": "2026-11-30",
-          "valid_until": "2026-12-06",
-          "source_term": "gehaktballetjes",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4318,7 +4134,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4345,7 +4161,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4372,7 +4188,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4399,7 +4215,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4426,7 +4242,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4479,16 +4295,16 @@
           "original_price": 6.99,
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
-          "source_term": "varkenshaas",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
-          "product_id": "ah_wi609816_2026-11-30",
-          "base_product_id": "ah_wi609816",
-          "ean": "8719587359280",
-          "quantity": "450 g",
-          "product_url": "https://www.ah.nl/producten/product/wi609816/ah-uit-eigen-keuken-zweedse-gehaktballetjes",
+          "product_id": "ah_wi435155_2026-11-30",
+          "base_product_id": "ah_wi435155",
+          "ean": "8718906863866",
+          "quantity": "445 g",
+          "product_url": "https://www.ah.nl/producten/product/wi435155/ah-pizza-mozzarella-pesto",
           "promotion_type": "multi_buy",
           "multi_buy_quantity": 2,
           "multi_buy_price": 12.0,
@@ -4500,14 +4316,14 @@
           "valid_until_estimated": null,
           "card_required": true,
           "personal_offer": false,
-          "name": "AH Uit eigen keuken Zweedse gehaktballetjes",
-          "discount": "14.16% korting",
+          "name": "AH Pizza mozzarella pesto",
+          "discount": "12.92% korting",
           "price": 6.0,
-          "original_price": 6.99,
+          "original_price": 6.89,
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
-          "source_term": "gehaktballetjes",
-          "observed_at_utc": "2026-11-30T19:31:13.631421+00:00",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4534,7 +4350,34 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "wortel",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
+          "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
+        },
+        {
+          "product_id": "ah_wi232017_2026-11-30",
+          "base_product_id": "ah_wi232017",
+          "ean": "8718265168510",
+          "quantity": "150 g",
+          "product_url": "https://www.ah.nl/producten/product/wi232017/ah-mozzarella-geraspt",
+          "promotion_type": "multi_buy",
+          "multi_buy_quantity": 2,
+          "multi_buy_price": 5.0,
+          "loyalty_program": null,
+          "loyalty_price": null,
+          "max_per_customer": null,
+          "in_store_only": false,
+          "online_only": false,
+          "valid_until_estimated": null,
+          "card_required": true,
+          "personal_offer": false,
+          "name": "AH Mozzarella geraspt",
+          "discount": "10.39% korting",
+          "price": 2.5,
+          "original_price": 2.79,
+          "valid_from": "2026-11-30",
+          "valid_until": "2026-12-06",
+          "source_term": "mozzarella",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4561,7 +4404,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "ui",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4615,7 +4458,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "kipfilet",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         },
         {
@@ -4696,7 +4539,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "rijst",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         }
       ],
@@ -4712,23 +4555,13 @@
           "source": "PrijsProfeet product search"
         },
         {
-          "name": "AH Knijpfruit mango zoete aardappel 6m+",
-          "quantity": "90 g",
-          "price": 0.99,
-          "product_url": "https://www.ah.nl/producten/product/wi461581/ah-knijpfruit-mango-zoete-aardappel-6m",
-          "product_id": "ah_wi461581_2026-11-30",
-          "base_product_id": "ah_wi461581",
-          "extracted_at": "2026-12-02T00:00:20.894000",
-          "source": "PrijsProfeet product search"
-        },
-        {
           "name": "AH Rauwkost Amsterdamse ui",
           "quantity": "150 g",
           "price": 2.49,
           "product_url": "https://www.ah.nl/producten/product/wi216034/ah-rauwkost-amsterdamse-ui",
           "product_id": "ah_wi216034_2026-11-30",
           "base_product_id": "ah_wi216034",
-          "extracted_at": "2026-12-02T00:00:19.380000",
+          "extracted_at": "2026-12-03T00:00:20.122000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4738,7 +4571,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi627581/ah-kleintje-boter-gekarameliseerde-ui",
           "product_id": "ah_wi627581_2026-11-30",
           "base_product_id": "ah_wi627581",
-          "extracted_at": "2026-12-02T00:00:19.899000",
+          "extracted_at": "2026-12-03T00:00:20.510000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4748,7 +4581,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi598965/knorr-cup-a-soup-franse-ui",
           "product_id": "ah_wi598965_2026-11-30",
           "base_product_id": "ah_wi598965",
-          "extracted_at": "2026-12-02T00:00:20.085000",
+          "extracted_at": "2026-12-03T00:00:20.646000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4758,7 +4591,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi606911/knorr-good-potatoes-spek-en-ui",
           "product_id": "ah_wi606911_2026-11-30",
           "base_product_id": "ah_wi606911",
-          "extracted_at": "2026-12-02T00:00:20.088000",
+          "extracted_at": "2026-12-03T00:00:20.649000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4768,7 +4601,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi606899/knorr-good-potatoes-ui-en-croutons",
           "product_id": "ah_wi606899_2026-11-30",
           "base_product_id": "ah_wi606899",
-          "extracted_at": "2026-12-02T00:00:20.090000",
+          "extracted_at": "2026-12-03T00:00:20.651000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4778,7 +4611,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi377215/ah-gehakt-met-ui",
           "product_id": "ah_wi377215_2026-11-30",
           "base_product_id": "ah_wi377215",
-          "extracted_at": "2026-12-02T00:00:19.609000",
+          "extracted_at": "2026-12-03T00:00:20.346000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4788,7 +4621,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi370449/ah-filet-americain-met-ui",
           "product_id": "ah_wi370449_2026-11-30",
           "base_product_id": "ah_wi370449",
-          "extracted_at": "2026-12-02T00:00:19.600000",
+          "extracted_at": "2026-12-03T00:00:20.338000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4798,7 +4631,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi440451/ah-filet-americain-ei-en-ui",
           "product_id": "ah_wi440451_2026-11-30",
           "base_product_id": "ah_wi440451",
-          "extracted_at": "2026-12-02T00:00:19.600000",
+          "extracted_at": "2026-12-03T00:00:20.339000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4808,7 +4641,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi508038/ah-pie-runderstoof-ui",
           "product_id": "ah_wi508038_2026-11-30",
           "base_product_id": "ah_wi508038",
-          "extracted_at": "2026-12-02T00:00:19.461000",
+          "extracted_at": "2026-12-03T00:00:20.211000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4818,7 +4651,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi597761/ah-excellent-verse-pinsa-spek-ui",
           "product_id": "ah_wi597761_2026-11-30",
           "base_product_id": "ah_wi597761",
-          "extracted_at": "2026-12-02T00:00:19.485000",
+          "extracted_at": "2026-12-03T00:00:20.223000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4838,7 +4671,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi610016/ah-50-groentesap-wortel-sinaas-gember",
           "product_id": "ah_wi610016_2026-11-30",
           "base_product_id": "ah_wi610016",
-          "extracted_at": "2026-12-02T00:00:19.445000",
+          "extracted_at": "2026-12-03T00:00:20.196000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4848,7 +4681,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi610092/ah-80-groentesap-paprika-wortel",
           "product_id": "ah_wi610092_2026-11-30",
           "base_product_id": "ah_wi610092",
-          "extracted_at": "2026-12-02T00:00:19.451000",
+          "extracted_at": "2026-12-03T00:00:20.201000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4858,7 +4691,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi610094/ah-75-groentesmoothie-wortel-mango",
           "product_id": "ah_wi610094_2026-11-30",
           "base_product_id": "ah_wi610094",
-          "extracted_at": "2026-12-02T00:00:19.452000",
+          "extracted_at": "2026-12-03T00:00:20.203000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4868,7 +4701,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi610017/ah-50-groentesap-gele-wortel-mango-ananas",
           "product_id": "ah_wi610017_2026-11-30",
           "base_product_id": "ah_wi610017",
-          "extracted_at": "2026-12-02T00:00:19.454000",
+          "extracted_at": "2026-12-03T00:00:20.204000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4908,7 +4741,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi611650/ah-slaverrijker-spitskool-wortel",
           "product_id": "ah_wi611650_2026-11-30",
           "base_product_id": "ah_wi611650",
-          "extracted_at": "2026-12-02T00:00:19.387000",
+          "extracted_at": "2026-12-03T00:00:20.129000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4918,7 +4751,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi461580/ah-biologisch-knijpfruit-appel-wortel-6m",
           "product_id": "ah_wi461580_2026-11-30",
           "base_product_id": "ah_wi461580",
-          "extracted_at": "2026-12-02T00:00:20.894000",
+          "extracted_at": "2026-12-03T00:00:21.596000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4928,7 +4761,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi620810/ah-ovenschotel-scharrel-kipfilet-pesto",
           "product_id": "ah_wi620810_2026-11-30",
           "base_product_id": "ah_wi620810",
-          "extracted_at": "2026-12-02T00:00:19.562000",
+          "extracted_at": "2026-12-03T00:00:20.305000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4938,7 +4771,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi620811/ah-ovenschotel-kipfilet-knoflook-roomsaus",
           "product_id": "ah_wi620811_2026-11-30",
           "base_product_id": "ah_wi620811",
-          "extracted_at": "2026-12-02T00:00:19.562000",
+          "extracted_at": "2026-12-03T00:00:20.305000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4948,7 +4781,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi620796/ah-ovenschotel-kipfilet-champignon-room",
           "product_id": "ah_wi620796_2026-11-30",
           "base_product_id": "ah_wi620796",
-          "extracted_at": "2026-12-02T00:00:19.563000",
+          "extracted_at": "2026-12-03T00:00:20.306000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4958,7 +4791,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi620808/ah-ovenschotel-kipfilet-tomaat-mozzarella",
           "product_id": "ah_wi620808_2026-11-30",
           "base_product_id": "ah_wi620808",
-          "extracted_at": "2026-12-02T00:00:19.564000",
+          "extracted_at": "2026-12-03T00:00:20.306000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4968,7 +4801,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi620812/ah-ovenschotel-scharrel-kipfilet-koreaans",
           "product_id": "ah_wi620812_2026-11-30",
           "base_product_id": "ah_wi620812",
-          "extracted_at": "2026-12-02T00:00:19.566000",
+          "extracted_at": "2026-12-03T00:00:20.308000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4978,7 +4811,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi620797/ah-ovenschotel-kipfilet-tomaat-mascarpone",
           "product_id": "ah_wi620797_2026-11-30",
           "base_product_id": "ah_wi620797",
-          "extracted_at": "2026-12-02T00:00:19.567000",
+          "extracted_at": "2026-12-03T00:00:20.309000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4988,7 +4821,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi606900/knorr-good-potatoes-broccoli-en-kaas",
           "product_id": "ah_wi606900_2026-11-30",
           "base_product_id": "ah_wi606900",
-          "extracted_at": "2026-12-02T00:00:20.089000",
+          "extracted_at": "2026-12-03T00:00:20.650000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -4998,7 +4831,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi435433/ah-terra-pureersoep-broccoli-spinazie",
           "product_id": "ah_wi435433_2026-11-30",
           "base_product_id": "ah_wi435433",
-          "extracted_at": "2026-12-02T00:00:19.518000",
+          "extracted_at": "2026-12-03T00:00:20.247000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5028,7 +4861,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi123864/ah-tasty-tom-trostomaten",
           "product_id": "ah_wi123864_2026-11-30",
           "base_product_id": "ah_wi123864",
-          "extracted_at": "2026-12-02T00:00:19.373000",
+          "extracted_at": "2026-12-03T00:00:20.114000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5038,7 +4871,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi471641/ah-snoepgroente-tomaat",
           "product_id": "ah_wi471641_2026-11-30",
           "base_product_id": "ah_wi471641",
-          "extracted_at": "2026-12-02T00:00:19.333000",
+          "extracted_at": "2026-12-03T00:00:20.084000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5048,7 +4881,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi174027/van-wijngaarden-s-zaanse-tomaten-ketchup",
           "product_id": "ah_wi174027_2026-11-30",
           "base_product_id": "ah_wi174027",
-          "extracted_at": "2026-12-02T00:00:20.012000",
+          "extracted_at": "2026-12-03T00:00:20.582000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5058,7 +4891,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi448360/ah-rijst-rondjes-zeezout",
           "product_id": "ah_wi448360_2026-11-30",
           "base_product_id": "ah_wi448360",
-          "extracted_at": "2026-12-02T00:00:19.935000",
+          "extracted_at": "2026-12-03T00:00:20.526000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5068,7 +4901,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi174008/d-en-l-mayonaise-met-eieren",
           "product_id": "ah_wi174008_2026-11-30",
           "base_product_id": "ah_wi174008",
-          "extracted_at": "2026-12-02T00:00:20.040000",
+          "extracted_at": "2026-12-03T00:00:20.606000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5078,7 +4911,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi605150/ah-grillworst-zaanlander-kaas",
           "product_id": "ah_wi605150_2026-11-30",
           "base_product_id": "ah_wi605150",
-          "extracted_at": "2026-12-02T00:00:19.871000",
+          "extracted_at": "2026-12-03T00:00:20.496000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5088,7 +4921,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi604894/ah-oude-kaas-en-vijg-salade",
           "product_id": "ah_wi604894_2026-11-30",
           "base_product_id": "ah_wi604894",
-          "extracted_at": "2026-12-02T00:00:18.930000",
+          "extracted_at": "2026-12-03T00:00:19.645000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5098,7 +4931,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi387972/campina-magere-milde-kwark-kokos",
           "product_id": "ah_wi387972_2026-11-30",
           "base_product_id": "ah_wi387972",
-          "extracted_at": "2026-12-02T00:00:19.746000",
+          "extracted_at": "2026-12-03T00:00:20.427000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5108,7 +4941,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi434327/ah-vers-geperste-smoothie-yoghurt-kokos",
           "product_id": "ah_wi434327_2026-11-30",
           "base_product_id": "ah_wi434327",
-          "extracted_at": "2026-12-02T00:00:19.445000",
+          "extracted_at": "2026-12-03T00:00:20.197000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5118,7 +4951,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi608943/upfront-eiwit-matcha-latte-kokos",
           "product_id": "ah_wi608943_2026-11-30",
           "base_product_id": "ah_wi608943",
-          "extracted_at": "2026-12-02T00:00:20.756000",
+          "extracted_at": "2026-12-03T00:00:21.455000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5128,7 +4961,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi615665/ah-witte-kokos-smaak-kruidnoten",
           "product_id": "ah_wi615665_2026-11-30",
           "base_product_id": "ah_wi615665",
-          "extracted_at": "2026-12-02T00:00:20.164000",
+          "extracted_at": "2026-12-03T00:00:20.724000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5138,7 +4971,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi615667/ah-pandan-kokos-kruidnoten",
           "product_id": "ah_wi615667_2026-11-30",
           "base_product_id": "ah_wi615667",
-          "extracted_at": "2026-12-02T00:00:20.166000",
+          "extracted_at": "2026-12-03T00:00:20.725000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5148,7 +4981,7 @@
           "product_url": "https://www.ah.nl/producten/product/wi595204/andre%CC%81lon-kokos-volume-boost-shampoo",
           "product_id": "ah_wi595204_2026-11-30",
           "base_product_id": "ah_wi595204",
-          "extracted_at": "2026-12-02T00:00:20.567000",
+          "extracted_at": "2026-12-03T00:00:21.324000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5158,7 +4991,257 @@
           "product_url": "https://www.ah.nl/producten/product/wi595231/andre%CC%81lon-kokos-volume-boost-conditioner",
           "product_id": "ah_wi595231_2026-11-30",
           "base_product_id": "ah_wi595231",
-          "extracted_at": "2026-12-02T00:00:20.584000",
+          "extracted_at": "2026-12-03T00:00:21.330000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Mozzarella geraspt",
+          "quantity": "150 g",
+          "price": 2.79,
+          "product_url": "https://www.ah.nl/producten/product/wi232017/ah-mozzarella-geraspt",
+          "product_id": "ah_wi232017_2026-11-30",
+          "base_product_id": "ah_wi232017",
+          "extracted_at": "2026-12-03T00:00:20.406000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Knorr Good pasta tomaat mozzarella",
+          "quantity": "72 g",
+          "price": 2.19,
+          "product_url": "https://www.ah.nl/producten/product/wi606901/knorr-good-pasta-tomaat-mozzarella",
+          "product_id": "ah_wi606901_2026-11-30",
+          "base_product_id": "ah_wi606901",
+          "extracted_at": "2026-12-03T00:00:20.649000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Wagner Airfryer snack mozzarella",
+          "quantity": "195 g",
+          "price": 2.89,
+          "product_url": "https://www.ah.nl/producten/product/wi607314/wagner-airfryer-snack-mozzarella",
+          "product_id": "ah_wi607314_2026-11-30",
+          "base_product_id": "ah_wi607314",
+          "extracted_at": "2026-12-03T00:00:20.807000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Mezzelune con mozzarella",
+          "quantity": "250 g",
+          "price": 2.99,
+          "product_url": "https://www.ah.nl/producten/product/wi552780/ah-mezzelune-con-mozzarella",
+          "product_id": "ah_wi552780_2026-11-30",
+          "base_product_id": "ah_wi552780",
+          "extracted_at": "2026-12-03T00:00:20.535000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Wagner Piccolinis mini pizza tomaat mozzarella",
+          "quantity": "270 g",
+          "price": 3.69,
+          "product_url": "https://www.ah.nl/producten/product/wi167318/wagner-piccolinis-mini-pizza-tomaat-mozzarella",
+          "product_id": "ah_wi167318_2026-11-30",
+          "base_product_id": "ah_wi167318",
+          "extracted_at": "2026-12-03T00:00:20.804000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH M mozzarella parelcouscous",
+          "quantity": "270 g",
+          "price": 4.49,
+          "product_url": "https://www.ah.nl/producten/product/wi610800/ah-m-mozzarella-parelcouscous",
+          "product_id": "ah_wi610800_2026-11-30",
+          "base_product_id": "ah_wi610800",
+          "extracted_at": "2026-11-30T00:52:42.342000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Mora Oven & airfryer mozzarella cheese bites",
+          "quantity": "230 g",
+          "price": 5.29,
+          "product_url": "https://www.ah.nl/producten/product/wi565956/mora-oven-en-airfryer-mozzarella-cheese-bites",
+          "product_id": "ah_wi565956_2026-11-30",
+          "base_product_id": "ah_wi565956",
+          "extracted_at": "2026-12-03T00:00:20.797000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Tomaat mozzarella L",
+          "quantity": "450 g",
+          "price": 5.49,
+          "product_url": "https://www.ah.nl/producten/product/wi155467/ah-tomaat-mozzarella-l",
+          "product_id": "ah_wi155467_2026-11-30",
+          "base_product_id": "ah_wi155467",
+          "extracted_at": "2026-12-03T00:00:20.218000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Pizza mozzarella pesto",
+          "quantity": "445 g",
+          "price": 6.89,
+          "product_url": "https://www.ah.nl/producten/product/wi435155/ah-pizza-mozzarella-pesto",
+          "product_id": "ah_wi435155_2026-11-30",
+          "base_product_id": "ah_wi435155",
+          "extracted_at": "2026-12-03T00:00:20.236000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Ovenschotel varkenshaas mozzarella",
+          "quantity": "270 g",
+          "price": 6.99,
+          "product_url": "https://www.ah.nl/producten/product/wi620807/ah-ovenschotel-varkenshaas-mozzarella",
+          "product_id": "ah_wi620807_2026-11-30",
+          "base_product_id": "ah_wi620807",
+          "extracted_at": "2026-12-03T00:00:20.310000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Wrap kruidenroomkaas ham",
+          "quantity": "122 g",
+          "price": 3.69,
+          "product_url": "https://www.ah.nl/producten/product/wi481864/ah-wrap-kruidenroomkaas-ham",
+          "product_id": "ah_wi481864_2026-11-30",
+          "base_product_id": "ah_wi481864",
+          "extracted_at": "2026-12-03T00:00:19.613000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Pasta geraspte kaas",
+          "quantity": "150 g",
+          "price": 2.79,
+          "product_url": "https://www.ah.nl/producten/product/wi162601/ah-pasta-geraspte-kaas",
+          "product_id": "ah_wi162601_2026-11-30",
+          "base_product_id": "ah_wi162601",
+          "extracted_at": "2026-12-03T00:00:20.406000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Cheddar geraspte kaas",
+          "quantity": "150 g",
+          "price": 2.99,
+          "product_url": "https://www.ah.nl/producten/product/wi454161/ah-cheddar-geraspte-kaas",
+          "product_id": "ah_wi454161_2026-11-30",
+          "base_product_id": "ah_wi454161",
+          "extracted_at": "2026-12-03T00:00:20.407000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Ovengratin geraspte kaas",
+          "quantity": "150 g",
+          "price": 2.79,
+          "product_url": "https://www.ah.nl/producten/product/wi202090/ah-ovengratin-geraspte-kaas",
+          "product_id": "ah_wi202090_2026-11-30",
+          "base_product_id": "ah_wi202090",
+          "extracted_at": "2026-12-03T00:00:20.407000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Emmentaler geraspte kaas",
+          "quantity": "150 g",
+          "price": 2.99,
+          "product_url": "https://www.ah.nl/producten/product/wi232018/ah-emmentaler-geraspte-kaas",
+          "product_id": "ah_wi232018_2026-11-30",
+          "base_product_id": "ah_wi232018",
+          "extracted_at": "2026-12-03T00:00:20.409000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Oude kaas L",
+          "quantity": "400 g",
+          "price": 5.49,
+          "product_url": "https://www.ah.nl/producten/product/wi579426/ah-oude-kaas-l",
+          "product_id": "ah_wi579426_2026-11-30",
+          "base_product_id": "ah_wi579426",
+          "extracted_at": "2026-12-03T00:00:20.219000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Goudse oud 48+ plakken",
+          "quantity": "160 g",
+          "price": 3.89,
+          "product_url": "https://www.ah.nl/producten/product/wi2606/ah-goudse-oud-48-plakken",
+          "product_id": "ah_wi2606_2026-11-30",
+          "base_product_id": "ah_wi2606",
+          "extracted_at": "2026-12-03T00:00:20.411000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Geraspte kaas speciaal voor pizza",
+          "quantity": "150 g",
+          "price": 2.79,
+          "product_url": "https://www.ah.nl/producten/product/wi197154/ah-geraspte-kaas-speciaal-voor-pizza",
+          "product_id": "ah_wi197154_2026-11-30",
+          "base_product_id": "ah_wi197154",
+          "extracted_at": "2026-12-03T00:00:20.407000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Tex-mex geraspte kaas",
+          "quantity": "150 g",
+          "price": 2.79,
+          "product_url": "https://www.ah.nl/producten/product/wi478232/ah-tex-mex-geraspte-kaas",
+          "product_id": "ah_wi478232_2026-11-30",
+          "base_product_id": "ah_wi478232",
+          "extracted_at": "2026-12-03T00:00:20.408000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Excellent Oude kaas truffel",
+          "quantity": "90 g",
+          "price": 3.29,
+          "product_url": "https://www.ah.nl/producten/product/wi604929/ah-excellent-oude-kaas-truffel",
+          "product_id": "ah_wi604929_2026-11-30",
+          "base_product_id": "ah_wi604929",
+          "extracted_at": "2026-12-03T00:00:20.491000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Filet americain oude kaas",
+          "quantity": "150 g",
+          "price": 3.19,
+          "product_url": "https://www.ah.nl/producten/product/wi600537/ah-filet-americain-oude-kaas",
+          "product_id": "ah_wi600537_2026-11-30",
+          "base_product_id": "ah_wi600537",
+          "extracted_at": "2026-12-03T00:00:20.340000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Fantini Pecorino",
+          "quantity": "375 ml",
+          "price": 3.99,
+          "product_url": "https://www.ah.nl/producten/product/wi625413/fantini-pecorino",
+          "product_id": "ah_wi625413_2026-11-30",
+          "base_product_id": "ah_wi625413",
+          "extracted_at": "2026-12-03T00:00:21.197000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "Heinz Pastasaus mascarpone grana padano",
+          "quantity": "350 g",
+          "price": 3.29,
+          "product_url": "https://www.ah.nl/producten/product/wi628055/heinz-pastasaus-mascarpone-grana-padano",
+          "product_id": "ah_wi628055_2026-11-30",
+          "base_product_id": "ah_wi628055",
+          "extracted_at": "2026-12-03T00:00:19.681000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Franse gruyere geraspt",
+          "quantity": "130 g",
+          "price": 3.45,
+          "product_url": "https://www.ah.nl/producten/product/wi232019/ah-franse-gruyere-geraspt",
+          "product_id": "ah_wi232019_2026-11-30",
+          "base_product_id": "ah_wi232019",
+          "extracted_at": "2026-12-03T00:00:20.408000",
+          "source": "PrijsProfeet product search"
+        },
+        {
+          "name": "AH Knijpfruit mango zoete aardappel 6m+",
+          "quantity": "90 g",
+          "price": 0.99,
+          "product_url": "https://www.ah.nl/producten/product/wi461581/ah-knijpfruit-mango-zoete-aardappel-6m",
+          "product_id": "ah_wi461581_2026-11-30",
+          "base_product_id": "ah_wi461581",
+          "extracted_at": "2026-12-02T00:00:20.894000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5189,16 +5272,6 @@
           "product_id": "ah_wi620806_2026-11-30",
           "base_product_id": "ah_wi620806",
           "extracted_at": "2026-12-02T00:00:19.564000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Ovenschotel varkenshaas mozzarella",
-          "quantity": "270 g",
-          "price": 6.99,
-          "product_url": "https://www.ah.nl/producten/product/wi620807/ah-ovenschotel-varkenshaas-mozzarella",
-          "product_id": "ah_wi620807_2026-11-30",
-          "base_product_id": "ah_wi620807",
-          "extracted_at": "2026-12-02T00:00:19.568000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5339,16 +5412,6 @@
           "product_id": "ah_wi606903_2026-11-30",
           "base_product_id": "ah_wi606903",
           "extracted_at": "2026-11-30T00:00:25.082000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Knorr Good pasta tomaat mozzarella",
-          "quantity": "72 g",
-          "price": 2.19,
-          "product_url": "https://www.ah.nl/producten/product/wi606901/knorr-good-pasta-tomaat-mozzarella",
-          "product_id": "ah_wi606901_2026-11-30",
-          "base_product_id": "ah_wi606901",
-          "extracted_at": "2026-11-30T00:00:25.083000",
           "source": "PrijsProfeet product search"
         },
         {
@@ -5860,621 +5923,11 @@
           "base_product_id": "ah_wi606670",
           "extracted_at": "2026-11-30T00:00:24.976000",
           "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Aardappel partjes Toscaans gekruid",
-          "quantity": "450 g",
-          "price": 0.99,
-          "product_url": "https://www.ah.nl/producten/product/wi128941/ah-aardappel-partjes-toscaans-gekruid",
-          "product_id": "ah_wi128941_2026-11-23",
-          "base_product_id": "ah_wi128941",
-          "extracted_at": "2026-11-29T00:00:32.146000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Rode bieten met ui",
-          "quantity": "355 g",
-          "price": 2.59,
-          "product_url": "https://www.ah.nl/producten/product/wi207527/hak-rode-bieten-met-ui",
-          "product_id": "ah_wi207527_2026-11-23",
-          "base_product_id": "ah_wi207527",
-          "extracted_at": "2026-11-29T00:00:32.135000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Aviko Rösti rondjes bacon & ui",
-          "quantity": "450 g",
-          "price": 2.99,
-          "product_url": "https://www.ah.nl/producten/product/wi166418/aviko-ro%CC%88sti-rondjes-bacon-en-ui",
-          "product_id": "ah_wi166418_2026-11-23",
-          "base_product_id": "ah_wi166418",
-          "extracted_at": "2026-11-29T00:00:33.647000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Broccoli",
-          "quantity": "los per 500 g",
-          "price": 1.35,
-          "product_url": "https://www.ah.nl/producten/product/wi210154/ah-broccoli",
-          "product_id": "ah_wi210154_2026-11-23",
-          "base_product_id": "ah_wi210154",
-          "extracted_at": "2026-11-29T00:00:32.142000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Broccoli",
-          "quantity": "500 g",
-          "price": 1.35,
-          "product_url": "https://www.ah.nl/producten/product/wi4177/ah-broccoli",
-          "product_id": "ah_wi4177_2026-11-23",
-          "base_product_id": "ah_wi4177",
-          "extracted_at": "2026-11-29T00:00:32.142000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Terra Groenteburger broccoli paprika",
-          "quantity": "160 g",
-          "price": 2.49,
-          "product_url": "https://www.ah.nl/producten/product/wi598992/ah-terra-groenteburger-broccoli-paprika",
-          "product_id": "ah_wi598992_2026-11-23",
-          "base_product_id": "ah_wi598992",
-          "extracted_at": "2026-11-29T00:00:32.364000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Stamppot bloemkool broccoli",
-          "quantity": "500 g",
-          "price": 4.99,
-          "product_url": "https://www.ah.nl/producten/product/wi624577/ah-stamppot-bloemkool-broccoli",
-          "product_id": "ah_wi624577_2026-11-23",
-          "base_product_id": "ah_wi624577",
-          "extracted_at": "2026-11-29T00:00:32.251000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Zilvervlies rijst",
-          "quantity": "400 g",
-          "price": 1.15,
-          "product_url": "https://www.ah.nl/producten/product/wi3512/lassie-zilvervlies-rijst",
-          "product_id": "ah_wi3512_2026-11-23",
-          "base_product_id": "ah_wi3512",
-          "extracted_at": "2026-11-29T00:00:33.147000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Zilvervlies rijst panklaar",
-          "quantity": "250 g",
-          "price": 1.75,
-          "product_url": "https://www.ah.nl/producten/product/wi197583/lassie-zilvervlies-rijst-panklaar",
-          "product_id": "ah_wi197583_2026-11-23",
-          "base_product_id": "ah_wi197583",
-          "extracted_at": "2026-11-29T00:00:33.151000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Gele Rijst",
-          "quantity": "325 g",
-          "price": 1.79,
-          "product_url": "https://www.ah.nl/producten/product/wi62372/lassie-gele-rijst",
-          "product_id": "ah_wi62372_2026-11-23",
-          "base_product_id": "ah_wi62372",
-          "extracted_at": "2026-11-29T00:00:33.150000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Zilvervlies rijst minuutje",
-          "quantity": "250 g",
-          "price": 1.99,
-          "product_url": "https://www.ah.nl/producten/product/wi211931/lassie-zilvervlies-rijst-minuutje",
-          "product_id": "ah_wi211931_2026-11-23",
-          "base_product_id": "ah_wi211931",
-          "extracted_at": "2026-11-29T00:00:33.148000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Tover rijst panklaar",
-          "quantity": "250 g",
-          "price": 1.99,
-          "product_url": "https://www.ah.nl/producten/product/wi144308/lassie-tover-rijst-panklaar",
-          "product_id": "ah_wi144308_2026-11-23",
-          "base_product_id": "ah_wi144308",
-          "extracted_at": "2026-11-29T00:00:33.152000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Pandan rijst",
-          "quantity": "375 g",
-          "price": 2.09,
-          "product_url": "https://www.ah.nl/producten/product/wi525280/lassie-pandan-rijst",
-          "product_id": "ah_wi525280_2026-11-23",
-          "base_product_id": "ah_wi525280",
-          "extracted_at": "2026-11-29T00:00:33.153000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Basmati rijst minuutje",
-          "quantity": "250 g",
-          "price": 2.15,
-          "product_url": "https://www.ah.nl/producten/product/wi525278/lassie-basmati-rijst-minuutje",
-          "product_id": "ah_wi525278_2026-11-23",
-          "base_product_id": "ah_wi525278",
-          "extracted_at": "2026-11-29T00:00:33.152000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Zilvervlies rijst voordeelpak",
-          "quantity": "750 g",
-          "price": 2.19,
-          "product_url": "https://www.ah.nl/producten/product/wi484983/lassie-zilvervlies-rijst-voordeelpak",
-          "product_id": "ah_wi484983_2026-11-23",
-          "base_product_id": "ah_wi484983",
-          "extracted_at": "2026-11-29T00:00:33.151000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Basmati rijst",
-          "quantity": "375 g",
-          "price": 2.29,
-          "product_url": "https://www.ah.nl/producten/product/wi525273/lassie-basmati-rijst",
-          "product_id": "ah_wi525273_2026-11-23",
-          "base_product_id": "ah_wi525273",
-          "extracted_at": "2026-11-29T00:00:33.147000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Risotto rijst",
-          "quantity": "400 g",
-          "price": 2.39,
-          "product_url": "https://www.ah.nl/producten/product/wi57680/lassie-risotto-rijst",
-          "product_id": "ah_wi57680_2026-11-23",
-          "base_product_id": "ah_wi57680",
-          "extracted_at": "2026-11-29T00:00:33.151000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Basmati rijst builtje",
-          "quantity": "300 g",
-          "price": 2.55,
-          "product_url": "https://www.ah.nl/producten/product/wi553563/lassie-basmati-rijst-builtje",
-          "product_id": "ah_wi553563_2026-11-23",
-          "base_product_id": "ah_wi553563",
-          "extracted_at": "2026-11-29T00:00:33.150000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lassie Pandan rijst builtje",
-          "quantity": "300 g",
-          "price": 2.55,
-          "product_url": "https://www.ah.nl/producten/product/wi395661/lassie-pandan-rijst-builtje",
-          "product_id": "ah_wi395661_2026-11-23",
-          "base_product_id": "ah_wi395661",
-          "extracted_at": "2026-11-29T00:00:33.155000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Easy eats! pasta pomodoro",
-          "quantity": "400 g",
-          "price": 3.49,
-          "product_url": "https://www.ah.nl/producten/product/wi623814/hak-easy-eats-pasta-pomodoro",
-          "product_id": "ah_wi623814_2026-11-23",
-          "base_product_id": "ah_wi623814",
-          "extracted_at": "2026-11-29T00:00:31.997000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Easy eats! pasta paprika mascarpone",
-          "quantity": "400 g",
-          "price": 3.49,
-          "product_url": "https://www.ah.nl/producten/product/wi629659/hak-easy-eats-pasta-paprika-mascarpone",
-          "product_id": "ah_wi629659_2026-11-23",
-          "base_product_id": "ah_wi629659",
-          "extracted_at": "2026-11-29T00:00:32.136000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Easy eats! protein pasta con spinaci",
-          "quantity": "400 g",
-          "price": 3.49,
-          "product_url": "https://www.ah.nl/producten/product/wi629658/hak-easy-eats-protein-pasta-con-spinaci",
-          "product_id": "ah_wi629658_2026-11-23",
-          "base_product_id": "ah_wi629658",
-          "extracted_at": "2026-11-29T00:00:32.136000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Whiskas Temptations kip & kaas kattensnacks",
-          "quantity": "60 g",
-          "price": 2.19,
-          "product_url": "https://www.ah.nl/producten/product/wi129048/whiskas-temptations-kip-en-kaas-kattensnacks",
-          "product_id": "ah_wi129048_2026-11-23",
-          "base_product_id": "ah_wi129048",
-          "extracted_at": "2026-11-29T00:00:34.889000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Catisfactions Kattensnack kaas",
-          "quantity": "60 g",
-          "price": 2.39,
-          "product_url": "https://www.ah.nl/producten/product/wi200523/catisfactions-kattensnack-kaas",
-          "product_id": "ah_wi200523_2026-11-23",
-          "base_product_id": "ah_wi200523",
-          "extracted_at": "2026-11-29T00:00:34.890000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten",
-          "quantity": "190 g",
-          "price": 1.09,
-          "product_url": "https://www.ah.nl/producten/product/wi569512/hak-kikkererwten",
-          "product_id": "ah_wi569512_2026-11-23",
-          "base_product_id": "ah_wi569512",
-          "extracted_at": "2026-11-29T00:00:32.136000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten",
-          "quantity": "380 g",
-          "price": 1.49,
-          "product_url": "https://www.ah.nl/producten/product/wi569513/hak-kikkererwten",
-          "product_id": "ah_wi569513_2026-11-23",
-          "base_product_id": "ah_wi569513",
-          "extracted_at": "2026-11-29T00:00:31.995000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten",
-          "quantity": "360 g",
-          "price": 1.99,
-          "product_url": "https://www.ah.nl/producten/product/wi435897/hak-kikkererwten",
-          "product_id": "ah_wi435897_2026-11-23",
-          "base_product_id": "ah_wi435897",
-          "extracted_at": "2026-11-29T00:00:32.007000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Hak Kikkererwten",
-          "quantity": "225 g",
-          "price": 2.19,
-          "product_url": "https://www.ah.nl/producten/product/wi374219/hak-kikkererwten",
-          "product_id": "ah_wi374219_2026-11-23",
-          "base_product_id": "ah_wi374219",
-          "extracted_at": "2026-11-29T00:00:32.003000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Alpro Dessert kokos stracciatella",
-          "quantity": "120 g",
-          "price": 1.49,
-          "product_url": "https://www.ah.nl/producten/product/wi606100/alpro-dessert-kokos-stracciatella",
-          "product_id": "ah_wi606100_2026-11-23",
-          "base_product_id": "ah_wi606100",
-          "extracted_at": "2026-11-29T00:00:32.473000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Alpro Dessert kokos gezouten karamel",
-          "quantity": "120 g",
-          "price": 1.49,
-          "product_url": "https://www.ah.nl/producten/product/wi606099/alpro-dessert-kokos-gezouten-karamel",
-          "product_id": "ah_wi606099_2026-11-23",
-          "base_product_id": "ah_wi606099",
-          "extracted_at": "2026-11-29T00:00:32.475000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Isey Air chocolade kokos",
-          "quantity": "125 g",
-          "price": 1.69,
-          "product_url": "https://www.ah.nl/producten/product/wi601698/isey-air-chocolade-kokos",
-          "product_id": "ah_wi601698_2026-11-23",
-          "base_product_id": "ah_wi601698",
-          "extracted_at": "2026-11-29T00:00:32.866000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Alpro Barista kokos",
-          "quantity": "0,75 l",
-          "price": 2.89,
-          "product_url": "https://www.ah.nl/producten/product/wi570848/alpro-barista-kokos",
-          "product_id": "ah_wi570848_2026-11-23",
-          "base_product_id": "ah_wi570848",
-          "extracted_at": "2026-11-29T00:00:32.458000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Robijn Wasverzachter kokos",
-          "quantity": "38 wasbeurten",
-          "price": 7.89,
-          "product_url": "https://www.ah.nl/producten/product/wi590116/robijn-wasverzachter-kokos",
-          "product_id": "ah_wi590116_2026-11-23",
-          "base_product_id": "ah_wi590116",
-          "extracted_at": "2026-11-29T00:00:31.805000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Vers kokoswater",
-          "quantity": "250 ml",
-          "price": 1.99,
-          "product_url": "https://www.ah.nl/producten/product/wi616969/ah-vers-kokoswater",
-          "product_id": "ah_wi616969_2026-11-26",
-          "base_product_id": "ah_wi616969",
-          "extracted_at": "2026-11-29T00:00:32.216000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Verse watermeloen",
-          "quantity": "325 g",
-          "price": 3.99,
-          "product_url": "https://www.ah.nl/producten/product/wi447161/ah-verse-watermeloen",
-          "product_id": "ah_wi447161_2026-11-23",
-          "base_product_id": "ah_wi447161",
-          "extracted_at": "2026-11-29T00:00:32.206000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Bulgur witte kaas S",
-          "quantity": "205 g",
-          "price": 3.99,
-          "product_url": "https://www.ah.nl/producten/product/wi628021/ah-bulgur-witte-kaas-s",
-          "product_id": "ah_wi628021_2026-11-23",
-          "base_product_id": "ah_wi628021",
-          "extracted_at": "2026-11-29T00:00:32.255000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Witte kaas olijven",
-          "quantity": "130 g",
-          "price": 2.39,
-          "product_url": "https://www.ah.nl/producten/product/wi605181/ah-witte-kaas-olijven",
-          "product_id": "ah_wi605181_2026-11-30",
-          "base_product_id": "ah_wi605181",
-          "extracted_at": "2026-11-29T00:00:31.436000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Roomkaas avocado feta crème",
-          "quantity": "125 g",
-          "price": 2.99,
-          "product_url": "https://www.ah.nl/producten/product/wi604918/ah-roomkaas-avocado-feta-cre%CC%80me",
-          "product_id": "ah_wi604918_2026-11-30",
-          "base_product_id": "ah_wi604918",
-          "extracted_at": "2026-11-29T00:00:33.011000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Pittige feta dip",
-          "quantity": "110 g",
-          "price": 2.99,
-          "product_url": "https://www.ah.nl/producten/product/wi604906/ah-pittige-feta-dip",
-          "product_id": "ah_wi604906_2026-11-30",
-          "base_product_id": "ah_wi604906",
-          "extracted_at": "2026-11-29T00:00:33.016000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Lay's Oven baked tomato & mozzarella",
-          "quantity": "150 g",
-          "price": 2.49,
-          "product_url": "https://www.ah.nl/producten/product/wi628933/lay-s-oven-baked-tomato-en-mozzarella",
-          "product_id": "ah_wi628933_2026-11-23",
-          "base_product_id": "ah_wi628933",
-          "extracted_at": "2026-11-29T00:00:33.034000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Zanetti Mozzarella di bufala campana",
-          "quantity": "280 g",
-          "price": 3.69,
-          "product_url": "https://www.ah.nl/producten/product/wi132259/zanetti-mozzarella-di-bufala-campana",
-          "product_id": "ah_wi132259_2026-11-23",
-          "base_product_id": "ah_wi132259",
-          "extracted_at": "2026-11-29T00:00:32.689000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Mozzarella geraspt",
-          "quantity": "150 g",
-          "price": 2.79,
-          "product_url": "https://www.ah.nl/producten/product/wi232017/ah-mozzarella-geraspt",
-          "product_id": "ah_wi232017_2026-11-26",
-          "base_product_id": "ah_wi232017",
-          "extracted_at": "2026-11-29T00:00:32.781000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Mozzarella tomaat S",
-          "quantity": "210 g",
-          "price": 3.99,
-          "product_url": "https://www.ah.nl/producten/product/wi435208/ah-mozzarella-tomaat-s",
-          "product_id": "ah_wi435208_2026-11-23",
-          "base_product_id": "ah_wi435208",
-          "extracted_at": "2026-11-29T00:00:32.254000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Zanetti Mozzarella di bufala campana",
-          "quantity": "500 g",
-          "price": 4.99,
-          "product_url": "https://www.ah.nl/producten/product/wi384976/zanetti-mozzarella-di-bufala-campana",
-          "product_id": "ah_wi384976_2026-11-23",
-          "base_product_id": "ah_wi384976",
-          "extracted_at": "2026-11-29T00:00:32.699000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Pizza mozzarella pesto",
-          "quantity": "445 g",
-          "price": 6.89,
-          "product_url": "https://www.ah.nl/producten/product/wi435155/ah-pizza-mozzarella-pesto",
-          "product_id": "ah_wi435155_2026-11-26",
-          "base_product_id": "ah_wi435155",
-          "extracted_at": "2026-11-29T00:00:32.258000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Biologisch Buffelmozzarella 52+",
-          "quantity": "280 g",
-          "price": 2.79,
-          "product_url": "https://www.ah.nl/producten/product/wi238912/ah-biologisch-buffelmozzarella-52",
-          "product_id": "ah_wi238912_2026-11-23",
-          "base_product_id": "ah_wi238912",
-          "extracted_at": "2026-11-29T00:00:32.675000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Biologisch Mini buffelmozzarella",
-          "quantity": "280 g",
-          "price": 3.39,
-          "product_url": "https://www.ah.nl/producten/product/wi550417/ah-biologisch-mini-buffelmozzarella",
-          "product_id": "ah_wi550417_2026-11-23",
-          "base_product_id": "ah_wi550417",
-          "extracted_at": "2026-11-29T00:00:32.686000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Zanetti Stracciatella di burrata",
-          "quantity": "150 g",
-          "price": 3.49,
-          "product_url": "https://www.ah.nl/producten/product/wi540350/zanetti-stracciatella-di-burrata",
-          "product_id": "ah_wi540350_2026-11-23",
-          "base_product_id": "ah_wi540350",
-          "extracted_at": "2026-11-29T00:00:32.684000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Zanetti Burrata Italiana bio",
-          "quantity": "260 g",
-          "price": 3.99,
-          "product_url": "https://www.ah.nl/producten/product/wi516376/zanetti-burrata-italiana-bio",
-          "product_id": "ah_wi516376_2026-11-23",
-          "base_product_id": "ah_wi516376",
-          "extracted_at": "2026-11-29T00:00:32.682000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Zanetti Burrata con latte di bufala",
-          "quantity": "250 g",
-          "price": 3.99,
-          "product_url": "https://www.ah.nl/producten/product/wi437504/zanetti-burrata-con-latte-di-bufala",
-          "product_id": "ah_wi437504_2026-11-23",
-          "base_product_id": "ah_wi437504",
-          "extracted_at": "2026-11-29T00:00:32.708000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Zanetti Burrata",
-          "quantity": "285 g",
-          "price": 4.29,
-          "product_url": "https://www.ah.nl/producten/product/wi238951/zanetti-burrata",
-          "product_id": "ah_wi238951_2026-11-23",
-          "base_product_id": "ah_wi238951",
-          "extracted_at": "2026-11-29T00:00:32.688000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Zanetti Burrata truffel",
-          "quantity": "260 g",
-          "price": 4.69,
-          "product_url": "https://www.ah.nl/producten/product/wi492765/zanetti-burrata-truffel",
-          "product_id": "ah_wi492765_2026-11-23",
-          "base_product_id": "ah_wi492765",
-          "extracted_at": "2026-11-29T00:00:32.717000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Wrap kruidenroomkaas ham",
-          "quantity": "122 g",
-          "price": 3.69,
-          "product_url": "https://www.ah.nl/producten/product/wi481864/ah-wrap-kruidenroomkaas-ham",
-          "product_id": "ah_wi481864_2026-11-30",
-          "base_product_id": "ah_wi481864",
-          "extracted_at": "2026-11-29T00:00:31.436000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Pasta geraspte kaas",
-          "quantity": "150 g",
-          "price": 2.79,
-          "product_url": "https://www.ah.nl/producten/product/wi162601/ah-pasta-geraspte-kaas",
-          "product_id": "ah_wi162601_2026-11-26",
-          "base_product_id": "ah_wi162601",
-          "extracted_at": "2026-11-29T00:00:32.781000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Cheddar geraspte kaas",
-          "quantity": "150 g",
-          "price": 2.99,
-          "product_url": "https://www.ah.nl/producten/product/wi454161/ah-cheddar-geraspte-kaas",
-          "product_id": "ah_wi454161_2026-11-26",
-          "base_product_id": "ah_wi454161",
-          "extracted_at": "2026-11-29T00:00:32.782000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Ovengratin geraspte kaas",
-          "quantity": "150 g",
-          "price": 2.79,
-          "product_url": "https://www.ah.nl/producten/product/wi202090/ah-ovengratin-geraspte-kaas",
-          "product_id": "ah_wi202090_2026-11-26",
-          "base_product_id": "ah_wi202090",
-          "extracted_at": "2026-11-29T00:00:32.784000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Emmentaler geraspte kaas",
-          "quantity": "150 g",
-          "price": 2.99,
-          "product_url": "https://www.ah.nl/producten/product/wi232018/ah-emmentaler-geraspte-kaas",
-          "product_id": "ah_wi232018_2026-11-26",
-          "base_product_id": "ah_wi232018",
-          "extracted_at": "2026-11-29T00:00:32.787000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Geraspte kaas speciaal voor pizza",
-          "quantity": "150 g",
-          "price": 2.79,
-          "product_url": "https://www.ah.nl/producten/product/wi197154/ah-geraspte-kaas-speciaal-voor-pizza",
-          "product_id": "ah_wi197154_2026-11-26",
-          "base_product_id": "ah_wi197154",
-          "extracted_at": "2026-11-29T00:00:32.783000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Tex-mex geraspte kaas",
-          "quantity": "150 g",
-          "price": 2.79,
-          "product_url": "https://www.ah.nl/producten/product/wi478232/ah-tex-mex-geraspte-kaas",
-          "product_id": "ah_wi478232_2026-11-26",
-          "base_product_id": "ah_wi478232",
-          "extracted_at": "2026-11-29T00:00:32.784000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Franse gruyere geraspt",
-          "quantity": "130 g",
-          "price": 3.45,
-          "product_url": "https://www.ah.nl/producten/product/wi232019/ah-franse-gruyere-geraspt",
-          "product_id": "ah_wi232019_2026-11-26",
-          "base_product_id": "ah_wi232019",
-          "extracted_at": "2026-11-29T00:00:32.785000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "AH Goudse oud 48+ plakken",
-          "quantity": "160 g",
-          "price": 3.89,
-          "product_url": "https://www.ah.nl/producten/product/wi2606/ah-goudse-oud-48-plakken",
-          "product_id": "ah_wi2606_2026-11-26",
-          "base_product_id": "ah_wi2606",
-          "extracted_at": "2026-11-29T00:00:32.770000",
-          "source": "PrijsProfeet product search"
         }
       ]
     },
     "Lidl": {
-      "updated_at": "2026-12-02T03:07:56.634575+00:00",
+      "updated_at": "2026-12-03T07:52:49.927858+00:00",
       "deals": [
         {
           "product_id": "lidl_folder_speculoospasta_2026-11-30",
@@ -6500,7 +5953,7 @@
           "valid_from": "2026-11-30",
           "valid_until": "2026-12-06",
           "source_term": "pasta",
-          "observed_at_utc": "2026-12-02T03:07:56.634575+00:00",
+          "observed_at_utc": "2026-12-03T07:52:49.927858+00:00",
           "source_url": "https://www.prijsprofeet.nl/supermarkt-aanbiedingen-api/"
         }
       ],
@@ -6512,17 +5965,7 @@
           "product_url": "https://www.lidl.nl/c/service-contact-folders/s10008124",
           "product_id": "lidl_folder_speculoospasta_2026-11-30",
           "base_product_id": "lidl_folder_speculoospasta",
-          "extracted_at": "2026-12-02T03:06:19.325000",
-          "source": "PrijsProfeet product search"
-        },
-        {
-          "name": "Kriel met rozemarijn en zeezout",
-          "quantity": "500 g",
-          "price": 1.39,
-          "product_url": "https://www.lidl.nl/c/service-contact-folders/s10008124",
-          "product_id": "lidl_folder_kriel-met-rozemarijn-en-zeezout_2026-11-30",
-          "base_product_id": "lidl_folder_kriel-met-rozemarijn-en-zeezout",
-          "extracted_at": "2026-11-29T03:09:44.541000",
+          "extracted_at": "2026-12-03T06:58:02.021000",
           "source": "PrijsProfeet product search"
         }
       ]
